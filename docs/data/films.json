@@ -1164,10 +1164,10 @@
     "synopsis": "16 years old Pyteh splits his time between the wrestling mat and his family’s struggling Circassian diner in Newark. A single impulsive decision by his hustling father changes the course of his life, shaping a tale of pride, legacy, and masculinity.",
     "poster_url": "posters/920647.jpg",
     "tmdb_id": 920647,
-    "tmdb_rating": 5.0,
+    "tmdb_rating": 4.7,
     "imdb_id": "tt15005870",
     "imdb_rating": null,
-    "letterboxd_rating": 2.92,
+    "letterboxd_rating": 2.87,
     "letterboxd_url": "https://letterboxd.com/film/butterfly-jam-2026/",
     "screen_australia_url": "",
     "genres": [
@@ -1180,7 +1180,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:51.911172"
+    "added_at": "2026-12-14T17:03:11.934528"
   },
   {
     "title": "catalonia",
@@ -7948,35 +7948,6 @@
     "added_at": "2026-08-17T03:50:22.632182"
   },
   {
-    "title": "aisha can't fly away",
-    "year": 2025,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Morad Mostafa",
-    "synopsis": "Aisha, a 26-year-old Sudanese woman, lives in Ain-Shams, a neighborhood in Cairo with a large African migrant community. The authorities’ indifference to the violent tensions between Egyptians and various African nationalities, has allowed different gangs to seize control of the neighborhood. The situation quickly turns sour after one of them offers Aisha security in exchange for a favor.",
-    "poster_url": "posters/1337148.jpg",
-    "tmdb_id": 1337148,
-    "tmdb_rating": 5.5,
-    "imdb_id": "tt27907966",
-    "imdb_rating": null,
-    "letterboxd_rating": 2.34,
-    "letterboxd_url": "https://letterboxd.com/film/aisha-cant-fly-away/",
-    "screen_australia_url": "",
-    "genres": [
-      "Horror",
-      "Drama"
-    ],
-    "runtime_mins": 132,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-10-05T08:19:26.428803"
-  },
-  {
     "title": "aki (film)",
     "year": 2025,
     "festivals": [
@@ -12663,35 +12634,6 @@
     "added_at": "2026-07-20T06:22:46.500194"
   },
   {
-    "title": "one to one: john & yoko",
-    "year": 2025,
-    "festivals": [
-      "Sundance"
-    ],
-    "director": "Kevin Macdonald",
-    "synopsis": "An exploration of the seminal and transformative 18 months that one of music’s most famous couples — John Lennon and Yoko Ono — spent living in Greenwich Village, New York City, in the early 1970s.",
-    "poster_url": "posters/1320392.jpg",
-    "tmdb_id": 1320392,
-    "tmdb_rating": 7.1,
-    "imdb_id": "tt33029955",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.43,
-    "letterboxd_url": "https://letterboxd.com/film/one-to-one-john-yoko/",
-    "screen_australia_url": "",
-    "genres": [
-      "Documentary",
-      "Music"
-    ],
-    "runtime_mins": 104,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-09-21T07:45:21.910037"
-  },
-  {
     "title": "one woman one bra",
     "year": 2025,
     "festivals": [
@@ -16996,7 +16938,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:37:19.696642"
+    "added_at": "2026-12-14T17:03:14.379684"
   },
   {
     "title": "Within the Pines",
@@ -17456,6 +17398,35 @@
     "added_at": "2026-10-26T07:41:49.390771"
   },
   {
+    "title": "aisha can't fly away",
+    "year": 2024,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Morad Mostafa",
+    "synopsis": "Aisha, a 26-year-old Sudanese woman, lives in Ain-Shams, a neighborhood in Cairo with a large African migrant community. The authorities’ indifference to the violent tensions between Egyptians and various African nationalities, has allowed different gangs to seize control of the neighborhood. The situation quickly turns sour after one of them offers Aisha security in exchange for a favor.",
+    "poster_url": "posters/1337148.jpg",
+    "tmdb_id": 1337148,
+    "tmdb_rating": 5.6,
+    "imdb_id": "tt27907966",
+    "imdb_rating": null,
+    "letterboxd_rating": 2.33,
+    "letterboxd_url": "https://letterboxd.com/film/aisha-cant-fly-away/",
+    "screen_australia_url": "",
+    "genres": [
+      "Horror",
+      "Drama"
+    ],
+    "runtime_mins": 132,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:01:32.541701"
+  },
+  {
     "title": "algo viejo, algo nuevo, algo prestado",
     "year": 2024,
     "festivals": [
@@ -17566,7 +17537,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:57.540354"
+    "added_at": "2026-12-14T17:01:38.616371"
   },
   {
     "title": "an army of women",
@@ -17638,7 +17609,7 @@
     "tmdb_rating": 6.5,
     "imdb_id": "tt33037725",
     "imdb_rating": null,
-    "letterboxd_rating": 3.35,
+    "letterboxd_rating": 3.37,
     "letterboxd_url": "https://letterboxd.com/film/ancestral-visions-of-the-future/",
     "screen_australia_url": "",
     "genres": [
@@ -17651,7 +17622,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:55.356497"
+    "added_at": "2026-12-14T17:01:36.077886"
   },
   {
     "title": "andrea gets a divorce",
@@ -17783,7 +17754,7 @@
     "tmdb_rating": 7.3,
     "imdb_id": "tt30012657",
     "imdb_rating": null,
-    "letterboxd_rating": 3.74,
+    "letterboxd_rating": 3.75,
     "letterboxd_url": "https://letterboxd.com/film/apocalypse-in-the-tropics/",
     "screen_australia_url": "",
     "genres": [
@@ -17796,7 +17767,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:20.700008"
+    "added_at": "2026-12-14T17:00:47.162959"
   },
   {
     "title": "architecton",
@@ -17858,7 +17829,6 @@
     "title": "babygirl",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Halina Reijn",
@@ -17868,7 +17838,7 @@
     "tmdb_rating": 5.7,
     "imdb_id": "tt30057084",
     "imdb_rating": null,
-    "letterboxd_rating": 2.66,
+    "letterboxd_rating": 2.65,
     "letterboxd_url": "https://letterboxd.com/film/babygirl-2024/",
     "screen_australia_url": "",
     "genres": [
@@ -17882,7 +17852,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:44:21.157580"
+    "added_at": "2026-12-14T17:00:24.420018"
   },
   {
     "title": "backspot",
@@ -18375,6 +18345,35 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-08-17T03:45:02.396148"
+  },
+  {
+    "title": "bárbara paz",
+    "year": 2024,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Jennifer Liao",
+    "synopsis": "Barbara wants nothing more than to be a grandmother. When her son, Ethan, meets Kendall, a divorced mother of two, Barbara quickly becomes an ever-present force in their lives. Unannounced visits escalate to murder, and Barbara will do anything to protect her relationship with her grandchildren. With her life in danger, Kendall must outsmart her mother-in-law to save her children and expose Barbara for who she really is… before it’s too late.",
+    "poster_url": "posters/657630.jpg",
+    "tmdb_id": 657630,
+    "tmdb_rating": 5.9,
+    "imdb_id": "tt11457274",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Thriller",
+      "TV Movie"
+    ],
+    "runtime_mins": 87,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:00:22.133302"
   },
   {
     "title": "can i get a witness?",
@@ -19079,7 +19078,6 @@
     "title": "diciannove",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Giovanni Tortorici",
@@ -19089,7 +19087,7 @@
     "tmdb_rating": 6.0,
     "imdb_id": "tt27706317",
     "imdb_rating": null,
-    "letterboxd_rating": 3.0,
+    "letterboxd_rating": 2.99,
     "letterboxd_url": "https://letterboxd.com/film/diciannove/",
     "screen_australia_url": "",
     "genres": [
@@ -19102,7 +19100,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:46:05.332997"
+    "added_at": "2026-12-14T17:01:02.715920"
   },
   {
     "title": "disco afrika: a malagasy story",
@@ -19195,17 +19193,16 @@
     "title": "don't cry, butterfly",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Dương Diệu Linh",
-    "synopsis": "Tam, a diligent wedding venue staffer, discovers her husband’s affair on live TV. Rather than confronting him, she enlists a powerful spell master to win back his love. Tam’s daughter, Ha, pours her frustration into vivid fantasies of a brighter future abroad. Meanwhile, a mysterious House Spirit, visible only to the women, lurks beneath their cracked, leaky ceiling.",
+    "synopsis": "After discovering her husband’s affair on live television, a wedding venue worker seeks a powerful spell master to win back his love, while her daughter dreams of a brighter future abroad and a mysterious spirit haunts their crumbling home.",
     "poster_url": "posters/1234782.jpg",
     "tmdb_id": 1234782,
-    "tmdb_rating": 6.2,
+    "tmdb_rating": 6.3,
     "imdb_id": "tt21430026",
     "imdb_rating": null,
-    "letterboxd_rating": 3.21,
+    "letterboxd_rating": 3.22,
     "letterboxd_url": "https://letterboxd.com/film/dont-cry-butterfly/",
     "screen_australia_url": "",
     "genres": [
@@ -19219,7 +19216,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:45:04.630170"
+    "added_at": "2026-12-14T17:01:56.371208"
   },
   {
     "title": "dory previn: on my way to where",
@@ -19845,7 +19842,7 @@
     "tmdb_rating": 5.9,
     "imdb_id": "tt27819140",
     "imdb_rating": null,
-    "letterboxd_rating": 2.6,
+    "letterboxd_rating": 2.59,
     "letterboxd_url": "https://letterboxd.com/film/finalement-2024/",
     "screen_australia_url": "",
     "genres": [
@@ -19860,7 +19857,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:14.073170"
+    "added_at": "2026-12-14T17:00:36.204608"
   },
   {
     "title": "fly",
@@ -19949,36 +19946,6 @@
     "added_at": "2026-10-19T07:34:22.490391"
   },
   {
-    "title": "francis ford coppola",
-    "year": 2024,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Francis Ford Coppola",
-    "synopsis": "In a futuristic New York known as New Rome, visionary architect Cesar Catilina dreams of building \"Megalopolis,\" a utopian city that redefines society’s limits. Opposing him is the corrupt Mayor Franklyn Cicero, who clings to power and profit. Between them stands Julia, the mayor’s daughter, whose love for Cesar forces her to choose between loyalty, ambition, and the fate of humanity.",
-    "poster_url": "posters/592831.jpg",
-    "tmdb_id": 592831,
-    "tmdb_rating": 5.1,
-    "imdb_id": "tt10128846",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Science Fiction",
-      "Drama",
-      "Fantasy"
-    ],
-    "runtime_mins": 138,
-    "revenue": 14387154,
-    "budget": 120000000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-10-26T07:40:24.936819"
-  },
-  {
     "title": "frewaka",
     "year": 2024,
     "festivals": [
@@ -20034,7 +20001,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:48.874648"
+    "added_at": "2026-12-14T17:01:27.726495"
   },
   {
     "title": "from ground zero",
@@ -20277,14 +20244,13 @@
     "title": "happyend",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Neo Sora",
     "synopsis": "In a near-future Japanese city bracing for a devastating earthquake, a group of teenage friends navigate personal struggles and fractured bonds amid rising tension.",
     "poster_url": "posters/730251.jpg",
     "tmdb_id": 730251,
-    "tmdb_rating": 6.9,
+    "tmdb_rating": 7.0,
     "imdb_id": "tt29279903",
     "imdb_rating": null,
     "letterboxd_rating": 4.01,
@@ -20301,7 +20267,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:45:09.122685"
+    "added_at": "2026-12-14T17:01:05.242433"
   },
   {
     "title": "hayao miyazaki and the heron",
@@ -20423,7 +20389,7 @@
     "title": "horizon: an american saga – chapter 1",
     "year": 2024,
     "festivals": [
-      "Cannes"
+      "Venice"
     ],
     "director": "Kevin Costner",
     "synopsis": "In 1859, families discover the lure of the Old West as they settle in territories from Wyoming to Kansas. Meanwhile, a gruff cowboy finds himself on the run with a prostitute and a young boy after killing a fellow gunman.",
@@ -20446,7 +20412,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-10-26T07:40:49.584311"
+    "added_at": "2026-12-14T17:00:38.851972"
   },
   {
     "title": "horizon: an american saga – chapter 2",
@@ -20458,10 +20424,10 @@
     "synopsis": "Explore the lure of the Old West and how it was won—and lost—through the blood, sweat and tears of many. Spanning 15 years before, during, and following the Civil War, from 1859 to 1874, embark on an emotional journey across a country at war with itself, experienced through the lens of families, friends and foes all attempting to discover what it truly means to be the United States of America.",
     "poster_url": "posters/1120368.jpg",
     "tmdb_id": 1120368,
-    "tmdb_rating": 6.8,
+    "tmdb_rating": 6.7,
     "imdb_id": "tt27665778",
     "imdb_rating": null,
-    "letterboxd_rating": 3.24,
+    "letterboxd_rating": 3.23,
     "letterboxd_url": "https://letterboxd.com/film/horizon-an-american-saga-chapter-2/",
     "screen_australia_url": "",
     "genres": [
@@ -20475,7 +20441,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:18.493941"
+    "added_at": "2026-12-14T17:00:43.549114"
   },
   {
     "title": "horror film",
@@ -20982,7 +20948,7 @@
     "tmdb_rating": 9.0,
     "imdb_id": "tt32909395",
     "imdb_rating": null,
-    "letterboxd_rating": 3.85,
+    "letterboxd_rating": 3.86,
     "letterboxd_url": "https://letterboxd.com/film/israel-palestine-on-swedish-tv-1958-1989/",
     "screen_australia_url": "",
     "genres": [
@@ -20996,7 +20962,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:22.946536"
+    "added_at": "2026-12-14T17:00:49.799151"
   },
   {
     "title": "it's what's inside",
@@ -21233,7 +21199,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:09.783417"
+    "added_at": "2026-12-14T17:00:26.632048"
   },
   {
     "title": "julie keeps quiet",
@@ -21329,7 +21295,6 @@
     "title": "kill the jockey",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Luis Ortega",
@@ -21339,7 +21304,7 @@
     "tmdb_rating": 6.7,
     "imdb_id": "tt28231777",
     "imdb_rating": null,
-    "letterboxd_rating": 3.57,
+    "letterboxd_rating": 3.58,
     "letterboxd_url": "https://letterboxd.com/film/kill-the-jockey-2024/",
     "screen_australia_url": "",
     "genres": [
@@ -21354,7 +21319,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:45:16.296895"
+    "added_at": "2026-12-14T17:00:28.949311"
   },
   {
     "title": "kinds of kindness",
@@ -21707,17 +21672,16 @@
     "title": "marco, the invented truth",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Aitor Arregi, Jon Garaño",
     "synopsis": "Enric Marco, a Spanish trade unionist, claims to be a survivor of Nazi concentration camps.",
     "poster_url": "posters/1195100.jpg",
     "tmdb_id": 1195100,
-    "tmdb_rating": 6.8,
+    "tmdb_rating": 6.9,
     "imdb_id": "tt29298085",
     "imdb_rating": null,
-    "letterboxd_rating": 3.4,
+    "letterboxd_rating": 3.41,
     "letterboxd_url": "https://letterboxd.com/film/marco-the-invented-truth/",
     "screen_australia_url": "",
     "genres": [
@@ -21731,7 +21695,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:46:54.199073"
+    "added_at": "2026-12-14T17:01:07.601906"
   },
   {
     "title": "matt and mara",
@@ -21973,7 +21937,7 @@
     "synopsis": "A documentary that focuses on Hayao Miyazaki’s deep connection to nature and the environmental themes expressed through his films.",
     "poster_url": "posters/1320480.jpg",
     "tmdb_id": 1320480,
-    "tmdb_rating": 7.8,
+    "tmdb_rating": 8.4,
     "imdb_id": "tt33030449",
     "imdb_rating": null,
     "letterboxd_rating": 3.66,
@@ -21989,7 +21953,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:51.030743"
+    "added_at": "2026-12-14T17:01:30.283584"
   },
   {
     "title": "mogwai: if the stars had a sound",
@@ -22380,7 +22344,7 @@
     "tmdb_rating": 6.0,
     "imdb_id": "tt33022319",
     "imdb_rating": null,
-    "letterboxd_rating": 3.27,
+    "letterboxd_rating": 3.28,
     "letterboxd_url": "https://letterboxd.com/film/no-sleep-till/",
     "screen_australia_url": "",
     "genres": [
@@ -22393,7 +22357,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:45:11.260241"
+    "added_at": "2026-12-14T17:01:58.963979"
   },
   {
     "title": "of dogs and men",
@@ -22421,7 +22385,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:33.864956"
+    "added_at": "2026-12-14T17:01:12.863114"
   },
   {
     "title": "on becoming a guinea fowl",
@@ -22465,7 +22429,7 @@
     "tmdb_rating": 5.8,
     "imdb_id": "tt33030347",
     "imdb_rating": null,
-    "letterboxd_rating": 3.35,
+    "letterboxd_rating": 3.37,
     "letterboxd_url": "https://letterboxd.com/film/one-of-those-days-when-hemme-dies/",
     "screen_australia_url": "",
     "genres": [
@@ -22478,7 +22442,36 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:38.025197"
+    "added_at": "2026-12-14T17:01:15.233014"
+  },
+  {
+    "title": "one to one: john & yoko",
+    "year": 2024,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Kevin Macdonald",
+    "synopsis": "An exploration of the seminal and transformative 18 months that one of music’s most famous couples — John Lennon and Yoko Ono — spent living in Greenwich Village, New York City, in the early 1970s.",
+    "poster_url": "posters/1320392.jpg",
+    "tmdb_id": 1320392,
+    "tmdb_rating": 7.1,
+    "imdb_id": "tt33029955",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.72,
+    "letterboxd_url": "https://letterboxd.com/film/one-to-one-john-yoko/",
+    "screen_australia_url": "",
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "runtime_mins": 104,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:00:52.357165"
   },
   {
     "title": "palestine",
@@ -22518,10 +22511,10 @@
     "synopsis": "An unconventional romantic comedy about a young American photographer and a French girl with a taste for the macabre. Paul and Paulette’s chance encounter on a Parisian boulevard sparks an unusual friendship that grows around a dark game; reenacting scenes of notorious crimes from bygone eras at the sites they occurred. As their morbid road trip approaches the more recent past it becomes more uncomfortable, blurring the lines between reality and fantasy, but finding a surprising joy in the darker corners of humanity.",
     "poster_url": "posters/1225467.jpg",
     "tmdb_id": 1225467,
-    "tmdb_rating": null,
+    "tmdb_rating": 8.0,
     "imdb_id": "tt26341960",
     "imdb_rating": null,
-    "letterboxd_rating": 3.39,
+    "letterboxd_rating": 3.4,
     "letterboxd_url": "https://letterboxd.com/film/paul-paulette-take-a-bath/",
     "screen_australia_url": "",
     "genres": [
@@ -22536,7 +22529,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:45:13.565778"
+    "added_at": "2026-12-14T17:02:01.525245"
   },
   {
     "title": "peaches goes bananas",
@@ -22548,7 +22541,7 @@
     "synopsis": "For the past 17 years, Marie Losier has captured the dynamic and provocative essence of Peaches, the trailblazing feminist queer icon.  This intimate portrait offers a deep dive into the life of an inspiring, taboo-shattering artist. Discover Peaches’ electrifying concerts, her close bond with her sister and how her boundless energy, fearless exploration on and off stage has transformed every phase of her life into a captivating work of art.",
     "poster_url": "posters/1268422.jpg",
     "tmdb_id": 1268422,
-    "tmdb_rating": 7.2,
+    "tmdb_rating": 6.8,
     "imdb_id": "tt30327721",
     "imdb_rating": null,
     "letterboxd_rating": 3.34,
@@ -22565,37 +22558,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:45:06.111442"
-  },
-  {
-    "title": "pet shop days",
-    "year": 2024,
-    "festivals": [
-      "SXSW"
-    ],
-    "director": "Olmo Schnabel",
-    "synopsis": "On the run from his unforgiving father in Mexico, Alejandro finds himself in New York City, where he meets Jack, a pet store employee with similar parental baggage. Together the two enter a whirlwind romance sending them down the rabbit hole of drugs and depravity in Manhattan’s underworld. When Alejandro’s past threatens to catch up with him, Jack is forced to choose between his family and a life on the run.",
-    "poster_url": "posters/1078545.jpg",
-    "tmdb_id": 1078545,
-    "tmdb_rating": 5.8,
-    "imdb_id": "tt26449042",
-    "imdb_rating": null,
-    "letterboxd_rating": 2.93,
-    "letterboxd_url": "https://letterboxd.com/film/pet-shop-days/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "Romance",
-      "Crime"
-    ],
-    "runtime_mins": 110,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-09T09:35:28.945521"
+    "added_at": "2026-12-14T17:01:48.046481"
   },
   {
     "title": "pimpinero: blood and oil",
@@ -22727,7 +22690,7 @@
     "tmdb_rating": 7.0,
     "imdb_id": "tt33030379",
     "imdb_rating": null,
-    "letterboxd_rating": 3.27,
+    "letterboxd_rating": 3.26,
     "letterboxd_url": "https://letterboxd.com/film/pooja-sir-2024/",
     "screen_australia_url": "",
     "genres": [
@@ -22741,7 +22704,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:40.189048"
+    "added_at": "2026-12-14T17:01:17.781180"
   },
   {
     "title": "preconceived",
@@ -22950,7 +22913,6 @@
     "title": "russians at war",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Anastasia Trofimova",
@@ -22960,7 +22922,7 @@
     "tmdb_rating": 6.5,
     "imdb_id": "tt32982707",
     "imdb_rating": null,
-    "letterboxd_rating": 3.35,
+    "letterboxd_rating": 3.39,
     "letterboxd_url": "https://letterboxd.com/film/russians-at-war/",
     "screen_australia_url": "",
     "genres": [
@@ -22974,13 +22936,13 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:45:50.482475"
+    "added_at": "2026-12-14T17:00:55.066736"
   },
   {
     "title": "sanatorium under the sign of the hourglass (film)",
     "year": 2024,
     "festivals": [
-      "Sitges"
+      "Venice"
     ],
     "director": "Stephen Quay, Timothy Quay",
     "synopsis": "Jozef embarks on a journey via a ghostly train to visit his dying father in a remote Galician sanatorium. Upon arrival, he discovers that the sanatorium exists in a realm where time is distorted—his father's death has not yet occurred, as time here lags behind the outside world by an undefined interval. Jozef's experiences become increasingly fragmented and dreamlike as he confronts various manifestations of his father, each representing different aspects of their relationship and his own psyche.",
@@ -22998,14 +22960,14 @@
       "Drama",
       "Horror"
     ],
-    "runtime_mins": 73,
+    "runtime_mins": 76,
     "revenue": null,
     "budget": null,
     "distributor": "",
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-10-19T07:33:40.889161"
+    "added_at": "2026-12-14T17:01:40.835443"
   },
   {
     "title": "sasquatch sunset",
@@ -23071,10 +23033,10 @@
       "Venice"
     ],
     "director": "Khaled Mansour",
-    "synopsis": "The story follows Hassan and his dog, Rambo, as they embark on a quest to save Rambo from Hassan's vengeful landlord, whom the dog attacked. Through his challenging journey across Cairo to find a safe haven for Rambo, Hassan confronts his deepest fears and rediscovers himself.",
+    "synopsis": "Hassan and his dog, Rambo, embark on a quest to save Rambo from Hassan's vengeful landlord, whom the dog attacked. Through his challenging journey across Cairo to find a safe haven for Rambo, Hassan confronts his deepest fears and rediscovers himself.",
     "poster_url": "posters/1170841.jpg",
     "tmdb_id": 1170841,
-    "tmdb_rating": 7.0,
+    "tmdb_rating": 7.6,
     "imdb_id": "tt33030125",
     "imdb_rating": null,
     "letterboxd_rating": 3.93,
@@ -23092,7 +23054,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:44.525080"
+    "added_at": "2026-12-14T17:01:22.866452"
   },
   {
     "title": "seeking mavis beacon",
@@ -23452,7 +23414,7 @@
     "tmdb_rating": 7.3,
     "imdb_id": "tt33029982",
     "imdb_rating": null,
-    "letterboxd_rating": 3.77,
+    "letterboxd_rating": 3.78,
     "letterboxd_url": "https://letterboxd.com/film/songs-of-slow-burning-earth/",
     "screen_australia_url": "",
     "genres": [
@@ -23466,7 +23428,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:27.361172"
+    "added_at": "2026-12-14T17:00:57.568314"
   },
   {
     "title": "soul of the desert",
@@ -23478,7 +23440,7 @@
     "synopsis": "A documentary on the road that tracks the journey by Georgina, an elderly transgender woman forced to cross the sandy peninsula Guajira, on foot, to obtain the thing she has desired for almost half a century: a document that will hand her the right to be what she has always felt she was, and will allow her, at long last, to vote.",
     "poster_url": "posters/1320275.jpg",
     "tmdb_id": 1320275,
-    "tmdb_rating": 5.0,
+    "tmdb_rating": 6.0,
     "imdb_id": "tt29360967",
     "imdb_rating": null,
     "letterboxd_rating": 3.43,
@@ -23494,7 +23456,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:45:08.238930"
+    "added_at": "2026-12-14T17:01:50.556791"
   },
   {
     "title": "souleymane's story",
@@ -23646,7 +23608,6 @@
     "title": "sudan, remember us",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Hind Meddeb",
@@ -23656,7 +23617,7 @@
     "tmdb_rating": 8.0,
     "imdb_id": "tt28522241",
     "imdb_rating": null,
-    "letterboxd_rating": 4.02,
+    "letterboxd_rating": 4.03,
     "letterboxd_url": "https://letterboxd.com/film/sudan-remember-us/",
     "screen_australia_url": "",
     "genres": [
@@ -23669,7 +23630,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:46:03.035945"
+    "added_at": "2026-12-14T17:01:52.882174"
   },
   {
     "title": "sujo",
@@ -23727,7 +23688,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:45:01.748294"
+    "added_at": "2026-12-14T17:01:43.129995"
   },
   {
     "title": "super/man: the christopher reeve story",
@@ -24050,7 +24011,7 @@
     "title": "the american backyard",
     "year": 2024,
     "festivals": [
-      "Sitges"
+      "Venice"
     ],
     "director": "Pupi Avati",
     "synopsis": "A troubled young man falls for an American military auxiliary in postwar Italy. A year later, he relocates to the American Midwest to write his first novel, next to her elderly mother's house—separated by a grim garden.",
@@ -24059,7 +24020,7 @@
     "tmdb_rating": 6.3,
     "imdb_id": "tt33029833",
     "imdb_rating": null,
-    "letterboxd_rating": 2.92,
+    "letterboxd_rating": 2.91,
     "letterboxd_url": "https://letterboxd.com/film/the-american-backyard/",
     "screen_australia_url": "",
     "genres": [
@@ -24073,7 +24034,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-10-19T07:33:56.196618"
+    "added_at": "2026-12-14T17:00:17.037965"
   },
   {
     "title": "the american society of magical negroes",
@@ -24837,10 +24798,10 @@
     "synopsis": "The New Year That Never Came is a tragicomedy whose action takes place in a single day, before the revolution of 1989, in which the characters search for normality, safety, love, freedom and meaning in an absurd world.",
     "poster_url": "posters/1320276.jpg",
     "tmdb_id": 1320276,
-    "tmdb_rating": 7.5,
+    "tmdb_rating": 7.4,
     "imdb_id": "tt33030375",
     "imdb_rating": null,
-    "letterboxd_rating": 3.81,
+    "letterboxd_rating": 3.82,
     "letterboxd_url": "https://letterboxd.com/film/the-new-year-that-never-came/",
     "screen_australia_url": "",
     "genres": [
@@ -24853,7 +24814,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:31.697159"
+    "added_at": "2026-12-14T17:01:10.319420"
   },
   {
     "title": "the paradise of thorns",
@@ -24997,13 +24958,12 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:11.819334"
+    "added_at": "2026-12-14T17:00:31.283318"
   },
   {
     "title": "the room next door",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Pedro Almodóvar",
@@ -25017,8 +24977,7 @@
     "letterboxd_url": "https://letterboxd.com/film/the-room-next-door-2024/",
     "screen_australia_url": "",
     "genres": [
-      "Drama",
-      "Comedy"
+      "Drama"
     ],
     "runtime_mins": 106,
     "revenue": 21519488,
@@ -25027,7 +24986,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:44:50.918392"
+    "added_at": "2026-12-14T17:00:19.573318"
   },
   {
     "title": "the roundup: punishment",
@@ -25174,7 +25133,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:46.726076"
+    "added_at": "2026-12-14T17:01:25.251132"
   },
   {
     "title": "the swedish torpedo",
@@ -25215,10 +25174,10 @@
     "synopsis": "A young single father trying to find the strength to love. A feminist librarian, single by conviction, who’s decided that she won’t be a mother. A six-year-old child trying to find a place in a new family structure. By revealing their aspirations, their fears, their choices, Carine Tardieu depicts different ways in which humans create families.",
     "poster_url": "posters/1096642.jpg",
     "tmdb_id": 1096642,
-    "tmdb_rating": 7.1,
+    "tmdb_rating": 7.2,
     "imdb_id": "tt33030403",
     "imdb_rating": null,
-    "letterboxd_rating": 3.65,
+    "letterboxd_rating": 3.66,
     "letterboxd_url": "https://letterboxd.com/film/the-ties-that-bind-us/",
     "screen_australia_url": "",
     "genres": [
@@ -25231,7 +25190,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:42.306519"
+    "added_at": "2026-12-14T17:01:20.461254"
   },
   {
     "title": "the truth vs. alex jones",
@@ -25583,7 +25542,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:45:03.905150"
+    "added_at": "2026-12-14T17:01:45.409176"
   },
   {
     "title": "to live, to die, to live again",
@@ -25813,7 +25772,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:29.517123"
+    "added_at": "2026-12-14T17:01:00.200301"
   },
   {
     "title": "u are the universe",
@@ -26425,6 +26384,34 @@
     "added_at": "2026-11-02T09:04:32.584965"
   },
   {
+    "title": "women's tales",
+    "year": 2024,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Jiang Ping, Niu Ben",
+    "synopsis": "The seaside girl, Coconut Sister, who was obsessed with dance, married early because she had not yet overcome poverty. Unexpectedly, her husband passed away, and she endured hardships to raise her naturally mentally retarded eldest daughter and adopted daughter Xiaofeng. After passing the college entrance examination, Xiao Feng became confused in love. After painful reflection, she became a female entrepreneur and eventually trained the third generation to become ballet dancers with her mother.",
+    "poster_url": "posters/1398960.jpg",
+    "tmdb_id": 1398960,
+    "tmdb_rating": null,
+    "imdb_id": null,
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": "https://letterboxd.com/film/womens-tales/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 106,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:01:55.444621"
+  },
+  {
     "title": "youth (hard times)",
     "year": 2024,
     "festivals": [
@@ -26456,17 +26443,16 @@
     "title": "youth (homecoming)",
     "year": 2024,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Wang Bing",
     "synopsis": "Wang Bing concludes his monumental Youth trilogy in expansive fashion, giving ever wider scope to the lives of migrant workers in Zhili’s textile factories as they plan to go to their remote hometowns to visit their families and celebrate the festivities for New Year’s break.",
     "poster_url": "posters/1319196.jpg",
     "tmdb_id": 1319196,
-    "tmdb_rating": 7.8,
+    "tmdb_rating": 7.6,
     "imdb_id": "tt33029375",
     "imdb_rating": null,
-    "letterboxd_rating": 3.9,
+    "letterboxd_rating": 3.92,
     "letterboxd_url": "https://letterboxd.com/film/youth-homecoming/",
     "screen_australia_url": "",
     "genres": [
@@ -26479,7 +26465,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:46:35.689027"
+    "added_at": "2026-12-14T17:00:33.656289"
   },
   {
     "title": "àma gloria",
@@ -27365,24 +27351,20 @@
     "title": "aggro dr1ft",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Harmony Korine",
     "synopsis": "In the seedy domain of Miami’s criminal underbelly, a seasoned hitman embarks on the relentless pursuit of his next target. As shot entirely through thermal lens, he navigates a twisted world where violence and madness reign supreme. Tensions unravel, leading to a psychedelic journey that blurs the lines between predator and prey.",
     "poster_url": "posters/1156118.jpg",
     "tmdb_id": 1156118,
-    "tmdb_rating": 5.9,
+    "tmdb_rating": 5.8,
     "imdb_id": "tt28494518",
     "imdb_rating": null,
-    "letterboxd_rating": 3.04,
+    "letterboxd_rating": 3.03,
     "letterboxd_url": "https://letterboxd.com/film/aggro-dr1ft/",
     "screen_australia_url": "",
     "genres": [
-      "Crime",
-      "Thriller",
-      "Action",
-      "Drama"
+      "Crime"
     ],
     "runtime_mins": 81,
     "revenue": 201351,
@@ -27391,7 +27373,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:43:14.232884"
+    "added_at": "2026-12-14T16:58:51.140413"
   },
   {
     "title": "agra",
@@ -27627,7 +27609,6 @@
     "title": "an endless sunday",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Alain Parroni",
@@ -27650,7 +27631,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:42:56.099849"
+    "added_at": "2026-12-14T16:59:10.851828"
   },
   {
     "title": "anatomy of a fall",
@@ -27905,7 +27886,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:24.986948"
+    "added_at": "2026-12-14T16:59:05.741613"
   },
   {
     "title": "being mary tyler moore",
@@ -28201,7 +28182,6 @@
     "title": "bye bye tiberias",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Lina Soualem",
@@ -28224,7 +28204,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:42:35.118581"
+    "added_at": "2026-12-14T17:00:08.809920"
   },
   {
     "title": "c.r.a.z.y.",
@@ -28251,6 +28231,36 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-09-14T07:44:04.764664"
+  },
+  {
+    "title": "c.r.a.z.y.",
+    "year": 2023,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Elizabeth Banks",
+    "synopsis": "Inspired by a true story, an oddball group of cops, criminals, tourists and teens converge in a Georgia forest where a 500-pound black bear goes on a murderous rampage after unintentionally ingesting cocaine.",
+    "poster_url": "posters/804150.jpg",
+    "tmdb_id": 804150,
+    "tmdb_rating": 6.0,
+    "imdb_id": "tt14209916",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.33,
+    "letterboxd_url": "https://letterboxd.com/film/crazy/",
+    "screen_australia_url": "",
+    "genres": [
+      "Thriller",
+      "Comedy",
+      "Crime"
+    ],
+    "runtime_mins": 95,
+    "revenue": 88314672,
+    "budget": 32500000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:00:12.480169"
   },
   {
     "title": "chicken for linda!",
@@ -28347,7 +28357,6 @@
     "title": "city of wind",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Lkhagvadulam Purev-Ochir",
@@ -28370,7 +28379,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:42:05.222830"
+    "added_at": "2026-12-14T16:59:08.233832"
   },
   {
     "title": "conann",
@@ -28448,7 +28457,8 @@
     "screen_australia_url": "",
     "genres": [
       "Romance",
-      "Drama"
+      "Drama",
+      "Comedy"
     ],
     "runtime_mins": 96,
     "revenue": 7837847,
@@ -28457,7 +28467,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:16.312102"
+    "added_at": "2026-12-14T16:58:53.563580"
   },
   {
     "title": "coup!",
@@ -28472,7 +28482,7 @@
     "tmdb_rating": 6.4,
     "imdb_id": "tt23793170",
     "imdb_rating": null,
-    "letterboxd_rating": 3.21,
+    "letterboxd_rating": 3.2,
     "letterboxd_url": "https://letterboxd.com/film/coup-2023/",
     "screen_australia_url": "",
     "genres": [
@@ -28486,7 +28496,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:01.794654"
+    "added_at": "2026-12-14T17:00:06.638024"
   },
   {
     "title": "creatura",
@@ -28575,7 +28585,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:18.534413"
+    "added_at": "2026-12-14T16:58:56.114285"
   },
   {
     "title": "dario argento panico",
@@ -28603,7 +28613,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:44.478713"
+    "added_at": "2026-12-14T16:59:40.172934"
   },
   {
     "title": "days of happiness",
@@ -28776,7 +28786,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:09.751174"
+    "added_at": "2026-12-14T16:58:40.969737"
   },
   {
     "title": "dungeons & dragons: honor among thieves",
@@ -28953,7 +28963,6 @@
     "title": "evil does not exist",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Ryusuke Hamaguchi",
@@ -28976,7 +28985,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-07T07:44:33.928938"
+    "added_at": "2026-12-14T16:58:43.547814"
   },
   {
     "title": "explanation for everything",
@@ -28988,10 +28997,10 @@
     "synopsis": "It’s summer in Budapest, high school student Abel is struggling to focus on his final exams, whilst coming to the realisation that he is hopelessly in love with his best friend Janka. The studious Janka has her own unrequited love with married history teacher Jakab—who had a previous confrontation with Abel’s conservative father. The tensions of a polarised society come unexpectedly to the surface when Abel’s history graduation exam turns into a national scandal.",
     "poster_url": "posters/1075989.jpg",
     "tmdb_id": 1075989,
-    "tmdb_rating": 6.8,
+    "tmdb_rating": 6.7,
     "imdb_id": "tt27788968",
     "imdb_rating": null,
-    "letterboxd_rating": 3.53,
+    "letterboxd_rating": 3.54,
     "letterboxd_url": "https://letterboxd.com/film/explanation-for-everything/",
     "screen_australia_url": "",
     "genres": [
@@ -29004,7 +29013,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:27.166009"
+    "added_at": "2026-12-14T16:59:13.222401"
   },
   {
     "title": "finestkind",
@@ -29133,10 +29142,10 @@
     "synopsis": "The day they move into a new neighborhood, the Feral family plans to look as normal and friendly as possible. But their son, Philemon, is no ordinary teenager. When he gets closer to his new neighbor, Camila, his thirst for blood grows and his difference becomes impossible to hide…",
     "poster_url": "posters/1158416.jpg",
     "tmdb_id": 1158416,
-    "tmdb_rating": 5.2,
+    "tmdb_rating": 5.3,
     "imdb_id": "tt22986716",
     "imdb_rating": null,
-    "letterboxd_rating": 3.07,
+    "letterboxd_rating": 3.06,
     "letterboxd_url": "https://letterboxd.com/film/for-night-will-come/",
     "screen_australia_url": "",
     "genres": [
@@ -29150,7 +29159,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:29.393084"
+    "added_at": "2026-12-14T16:59:15.576302"
   },
   {
     "title": "foremost by night",
@@ -29178,7 +29187,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:53.118674"
+    "added_at": "2026-12-14T16:59:54.190022"
   },
   {
     "title": "forever-forever",
@@ -29239,6 +29248,36 @@
     "added_at": "2026-04-20T13:41:18.395684"
   },
   {
+    "title": "francis ford coppola",
+    "year": 2023,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Francis Ford Coppola",
+    "synopsis": "In a futuristic New York known as New Rome, visionary architect Cesar Catilina dreams of building \"Megalopolis,\" a utopian city that redefines society’s limits. Opposing him is the corrupt Mayor Franklyn Cicero, who clings to power and profit. Between them stands Julia, the mayor’s daughter, whose love for Cesar forces her to choose between loyalty, ambition, and the fate of humanity.",
+    "poster_url": "posters/592831.jpg",
+    "tmdb_id": 592831,
+    "tmdb_rating": 5.1,
+    "imdb_id": "tt10128846",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Fantasy"
+    ],
+    "runtime_mins": 138,
+    "revenue": 14387154,
+    "budget": 120000000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:59:37.895588"
+  },
+  {
     "title": "frank capra: mr. america",
     "year": 2023,
     "festivals": [
@@ -29251,7 +29290,7 @@
     "tmdb_rating": 6.0,
     "imdb_id": "tt23185166",
     "imdb_rating": null,
-    "letterboxd_rating": 3.33,
+    "letterboxd_rating": 3.34,
     "letterboxd_url": "https://letterboxd.com/film/frank-capra-mr-america/",
     "screen_australia_url": "",
     "genres": [
@@ -29264,7 +29303,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:46.617815"
+    "added_at": "2026-12-14T16:59:42.624740"
   },
   {
     "title": "frybread face and me",
@@ -29352,7 +29391,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:44:05.692165"
+    "added_at": "2026-12-14T17:00:14.891377"
   },
   {
     "title": "going to mars: the nikki giovanni project",
@@ -29511,7 +29550,7 @@
     "tmdb_rating": 7.9,
     "imdb_id": "tt28494712",
     "imdb_rating": null,
-    "letterboxd_rating": 3.64,
+    "letterboxd_rating": 3.65,
     "letterboxd_url": "https://letterboxd.com/film/hollywoodgate/",
     "screen_australia_url": "",
     "genres": [
@@ -29525,7 +29564,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:20.569134"
+    "added_at": "2026-12-14T16:58:58.391460"
   },
   {
     "title": "hopeless (film)",
@@ -29569,7 +29608,7 @@
     "tmdb_rating": 6.9,
     "imdb_id": "tt24244436",
     "imdb_rating": null,
-    "letterboxd_rating": 3.63,
+    "letterboxd_rating": 3.64,
     "letterboxd_url": "https://letterboxd.com/film/housekeeping-for-beginners/",
     "screen_australia_url": "",
     "genres": [
@@ -29583,20 +29622,19 @@
     "distributor_intl": "Focus Features",
     "sales_agent": "New Europe Film Sales",
     "producers": [],
-    "added_at": "2026-09-14T07:43:31.510686"
+    "added_at": "2026-12-14T16:59:17.911192"
   },
   {
     "title": "humanist vampire seeking consenting suicidal person",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Ariane Louis-Seize",
     "synopsis": "Sasha is a young vampire with a serious problem: she's too sensitive to kill. When her exasperated parents cut off her blood supply, Sasha's life is in jeopardy. Luckily, she meets Paul, a lonely teenager with suicidal tendencies who is willing to give his life to save hers. But their friendly agreement soon becomes a nocturnal quest to fulfill Paul's last wishes before day breaks.",
     "poster_url": "posters/988402.jpg",
     "tmdb_id": 988402,
-    "tmdb_rating": 7.4,
+    "tmdb_rating": 7.5,
     "imdb_id": "tt24216998",
     "imdb_rating": null,
     "letterboxd_rating": 3.9,
@@ -29614,7 +29652,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:42:09.711786"
+    "added_at": "2026-12-14T16:59:57.141328"
   },
   {
     "title": "hundreds of beavers",
@@ -29977,7 +30015,7 @@
     "tmdb_rating": 6.4,
     "imdb_id": "tt15782690",
     "imdb_rating": null,
-    "letterboxd_rating": 3.09,
+    "letterboxd_rating": 3.1,
     "letterboxd_url": "https://letterboxd.com/film/in-the-land-of-saints-and-sinners/",
     "screen_australia_url": "",
     "genres": [
@@ -29992,7 +30030,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:35.886286"
+    "added_at": "2026-12-14T16:59:27.857303"
   },
   {
     "title": "in the rearview",
@@ -30078,7 +30116,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:50.969417"
+    "added_at": "2026-12-14T16:59:47.830739"
   },
   {
     "title": "ingeborg bachmann – journey into the desert",
@@ -30150,7 +30188,7 @@
     "tmdb_rating": 7.8,
     "imdb_id": "tt14225838",
     "imdb_rating": null,
-    "letterboxd_rating": 3.9,
+    "letterboxd_rating": 3.91,
     "letterboxd_url": "https://letterboxd.com/film/io-capitano/",
     "screen_australia_url": "",
     "genres": [
@@ -30164,7 +30202,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:11.938096"
+    "added_at": "2026-12-14T16:58:46.061695"
   },
   {
     "title": "it lives inside",
@@ -30803,7 +30841,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:40.314694"
+    "added_at": "2026-12-14T16:59:35.576549"
   },
   {
     "title": "lil nas x: long live montero",
@@ -31007,7 +31045,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:48.761032"
+    "added_at": "2026-12-14T16:59:45.101388"
   },
   {
     "title": "mamacruz",
@@ -31213,17 +31251,16 @@
     "title": "menus-plaisirs – les troisgros",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Frederick Wiseman",
-    "synopsis": "Founded in 1930, Troisgros has held three Michelin stars for 55 years. The children of the fourth generation, Marie-Pierre and Michel's sons are continuing the family business: César runs the Michelin-starred restaurant, \"Le Bois sans feuilles\" (\"The Leafless Wood\"), and Léo is in charge of one of the other two Troisgros restaurants, \"La Colline du colombier\" (\"The Dovecote Hill\"). From the daily market to the cheese maturing cellars, via the vineyard, the cattle farm and the vegetable garden adjacent to the restaurant, Menus-Plaisirs is an intimate, sensory journey through the kitchens of one of the world's most prestigious restaurants.",
+    "synopsis": "Founded in 1930, Troisgros has held three Michelin stars for 55 years. The children of the fourth generation, Marie-Pierre and Michel's sons, continue the family business: César, the Michelin-starred restaurant, 'Le Bois sans feuilles' ('The Leafless Wood'), and Léo, one of the other two Troisgros restaurants, 'La Colline du colombier' ('The Dovecote Hill'). From daily market to cheese maturing cellars, via the vineyard, the cattle farm, and the vegetable garden adjacent to the restaurant, Menus-Plaisirs explores an intimate, sensory journey through the kitchens of one of the world's most prestigious restaurants.",
     "poster_url": "posters/1077050.jpg",
     "tmdb_id": 1077050,
     "tmdb_rating": 7.1,
     "imdb_id": "tt28494786",
     "imdb_rating": null,
-    "letterboxd_rating": 4.01,
+    "letterboxd_rating": 4.02,
     "letterboxd_url": "https://letterboxd.com/film/menus-plaisirs-les-troisgros/",
     "screen_australia_url": "",
     "genres": [
@@ -31236,7 +31273,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:42:44.585709"
+    "added_at": "2026-12-14T16:59:00.830035"
   },
   {
     "title": "mimì: prince of darkness",
@@ -31576,7 +31613,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:55.341577"
+    "added_at": "2026-12-14T16:59:59.518341"
   },
   {
     "title": "on the adamant",
@@ -31689,7 +31726,37 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:33.732528"
+    "added_at": "2026-12-14T16:59:20.561793"
+  },
+  {
+    "title": "pet shop days",
+    "year": 2023,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Olmo Schnabel",
+    "synopsis": "On the run from his unforgiving father in Mexico, Alejandro finds himself in New York City, where he meets Jack, a pet store employee with similar parental baggage. Together the two enter a whirlwind romance sending them down the rabbit hole of drugs and depravity in Manhattan’s underworld. When Alejandro’s past threatens to catch up with him, Jack is forced to choose between his family and a life on the run.",
+    "poster_url": "posters/1078545.jpg",
+    "tmdb_id": 1078545,
+    "tmdb_rating": 4.9,
+    "imdb_id": "tt26449042",
+    "imdb_rating": null,
+    "letterboxd_rating": 2.92,
+    "letterboxd_url": "https://letterboxd.com/film/pet-shop-days/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Crime"
+    ],
+    "runtime_mins": 110,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:59:30.481002"
   },
   {
     "title": "pictures of ghosts",
@@ -31907,10 +31974,10 @@
     "synopsis": "\"Ars longa, vita brevis\" – art is long, life is short. This is one of Japanese music icon Ryuichi Sakamoto's favorite quotes, and the message that he leaves for viewers at the end of his final concert film, shot before he succumbed to cancer in March 2023. Consisting of only Sakamoto and his piano, Opus features the final live performances of 20 songs that Sakamoto meticulously curated to encapsulate his distinguished 40-year career.",
     "poster_url": "posters/1156189.jpg",
     "tmdb_id": 1156189,
-    "tmdb_rating": 7.7,
+    "tmdb_rating": 7.9,
     "imdb_id": "tt28490873",
     "imdb_rating": null,
-    "letterboxd_rating": 4.22,
+    "letterboxd_rating": 4.23,
     "letterboxd_url": "https://letterboxd.com/film/ryuichi-sakamoto-opus/",
     "screen_australia_url": "",
     "genres": [
@@ -31924,7 +31991,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:22.757853"
+    "added_at": "2026-12-14T16:59:03.065388"
   },
   {
     "title": "ryûsuke hamaguchi",
@@ -32043,14 +32110,13 @@
     "title": "shadow of fire",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Shinya Tsukamoto",
     "synopsis": "In the black market, a war orphan is confronted with the struggles of people living in the immediate aftermath of WWII.",
     "poster_url": "posters/1077877.jpg",
     "tmdb_id": 1077877,
-    "tmdb_rating": 7.5,
+    "tmdb_rating": 7.3,
     "imdb_id": "tt28497692",
     "imdb_rating": null,
     "letterboxd_rating": 3.6,
@@ -32067,7 +32133,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:42:23.619724"
+    "added_at": "2026-12-14T16:59:22.966972"
   },
   {
     "title": "shame on dry land",
@@ -32156,7 +32222,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:57.485210"
+    "added_at": "2026-12-14T17:00:01.932465"
   },
   {
     "title": "sisi & i",
@@ -32270,7 +32336,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:05.453249"
+    "added_at": "2026-12-14T16:58:36.281768"
   },
   {
     "title": "someday we'll tell each other everything",
@@ -33556,7 +33622,6 @@
     "title": "the rescue: the weight of the world",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Daniela Goggi",
@@ -33566,7 +33631,7 @@
     "tmdb_rating": 6.6,
     "imdb_id": "tt21340020",
     "imdb_rating": null,
-    "letterboxd_rating": 3.22,
+    "letterboxd_rating": 3.23,
     "letterboxd_url": "https://letterboxd.com/film/the-rescue-the-weight-of-the-world/",
     "screen_australia_url": "",
     "genres": [
@@ -33580,7 +33645,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:41:48.929213"
+    "added_at": "2026-12-14T16:59:32.949565"
   },
   {
     "title": "the roundup: no way out",
@@ -33752,7 +33817,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:59.617988"
+    "added_at": "2026-12-14T17:00:04.216236"
   },
   {
     "title": "the survival of kindness",
@@ -33879,10 +33944,10 @@
     "synopsis": "Johannes, a doctor of physics, travels with his doctoral supervisor to a scientific congress in the Alps. A series of mysterious incidents occur on site. He meets Karin, a mysterious jazz pianist who seems to know more about him than she can know. Suddenly, mysterious deaths begin to pile up and Johannes tries to uncover the secret under the mountain.",
     "poster_url": "posters/932801.jpg",
     "tmdb_id": 932801,
-    "tmdb_rating": 5.9,
+    "tmdb_rating": 5.8,
     "imdb_id": "tt18453866",
     "imdb_rating": null,
-    "letterboxd_rating": 3.21,
+    "letterboxd_rating": 3.22,
     "letterboxd_url": "https://letterboxd.com/film/the-universal-theory/",
     "screen_australia_url": "",
     "genres": [
@@ -33897,7 +33962,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:14.162098"
+    "added_at": "2026-12-14T16:58:48.613700"
   },
   {
     "title": "the world",
@@ -34283,7 +34348,6 @@
     "title": "upon open sky",
     "year": 2023,
     "festivals": [
-      "Toronto",
       "Venice"
     ],
     "director": "Mariana Arriaga, Santiago Arriaga",
@@ -34306,7 +34370,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-08-17T03:42:32.868825"
+    "added_at": "2026-12-14T16:59:25.393197"
   },
   {
     "title": "venice",
@@ -34321,7 +34385,7 @@
     "tmdb_rating": 6.6,
     "imdb_id": "tt22687790",
     "imdb_rating": null,
-    "letterboxd_rating": 3.41,
+    "letterboxd_rating": 3.42,
     "letterboxd_url": "https://letterboxd.com/film/venice/",
     "screen_australia_url": "",
     "genres": [
@@ -34336,7 +34400,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-09-14T07:43:07.586056"
+    "added_at": "2026-12-14T16:58:38.645468"
   },
   {
     "title": "vincent must die",
@@ -35260,7 +35324,7 @@
     "distributor_intl": "A24",
     "sales_agent": "Bankside Films",
     "producers": [],
-    "added_at": "2026-11-09T09:37:21.876189"
+    "added_at": "2026-12-14T17:03:16.847732"
   },
   {
     "title": "We Are Still Here",
@@ -35332,7 +35396,7 @@
     "synopsis": "Physicist Ted Hall is recruited to join the Manhattan Project as a teenager and goes to Los Alamos with no idea what he'll be working on. When he learns the true nature of the weapon being designed, he fears the post-war risk of a nuclear holocaust and begins to pass significant information to the Soviet Union.",
     "poster_url": "posters/1004677.jpg",
     "tmdb_id": 1004677,
-    "tmdb_rating": 6.2,
+    "tmdb_rating": 6.1,
     "imdb_id": "tt21376858",
     "imdb_rating": null,
     "letterboxd_rating": 3.32,
@@ -35348,7 +35412,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:48.767557"
+    "added_at": "2026-12-14T16:57:53.171325"
   },
   {
     "title": "a gaza weekend",
@@ -35523,7 +35587,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:56.675748"
+    "added_at": "2026-12-14T16:58:01.431006"
   },
   {
     "title": "a man of reason",
@@ -35728,7 +35792,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:14.331279"
+    "added_at": "2026-12-14T16:57:16.293960"
   },
   {
     "title": "am i ok?",
@@ -35846,7 +35910,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:19.062178"
+    "added_at": "2026-12-14T16:57:21.104103"
   },
   {
     "title": "aristotle and dante discover the secrets of the universe (film)",
@@ -35919,7 +35983,7 @@
     "tmdb_rating": 6.8,
     "imdb_id": "tt14176542",
     "imdb_rating": null,
-    "letterboxd_rating": 3.5,
+    "letterboxd_rating": 3.51,
     "letterboxd_url": "https://letterboxd.com/film/bardo-false-chronicle-of-a-handful-of-truths/",
     "screen_australia_url": "",
     "genres": [
@@ -35933,7 +35997,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:23.519283"
+    "added_at": "2026-12-14T16:57:26.063437"
   },
   {
     "title": "before, now & then",
@@ -35989,7 +36053,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:58.867360"
+    "added_at": "2026-12-14T16:58:03.932290"
   },
   {
     "title": "bobi wine: ghetto president",
@@ -36017,7 +36081,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:46.356661"
+    "added_at": "2026-12-14T16:57:50.711203"
   },
   {
     "title": "bodies bodies bodies",
@@ -36077,7 +36141,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:25.734570"
+    "added_at": "2026-12-14T16:57:28.406174"
   },
   {
     "title": "bones of crows",
@@ -36278,7 +36342,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:34.773487"
+    "added_at": "2026-12-14T16:57:38.534559"
   },
   {
     "title": "cannes",
@@ -36507,7 +36571,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:37.095393"
+    "added_at": "2026-12-14T16:57:40.876399"
   },
   {
     "title": "deadstream",
@@ -36654,7 +36718,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:17.568409"
+    "added_at": "2026-12-14T16:58:24.132400"
   },
   {
     "title": "dogborn",
@@ -36683,7 +36747,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:08.329389"
+    "added_at": "2026-12-14T16:58:14.387169"
   },
   {
     "title": "domingo and the mist",
@@ -36733,8 +36797,7 @@
     "genres": [
       "Science Fiction",
       "Mystery",
-      "Thriller",
-      "Horror"
+      "Thriller"
     ],
     "runtime_mins": 123,
     "revenue": 86700000,
@@ -36743,7 +36806,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:39.479079"
+    "added_at": "2026-12-14T16:57:43.211119"
   },
   {
     "title": "downfall: the case against boeing",
@@ -36800,7 +36863,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:41.826444"
+    "added_at": "2026-12-14T16:57:45.506685"
   },
   {
     "title": "eami",
@@ -36844,7 +36907,7 @@
     "tmdb_rating": 7.0,
     "imdb_id": "tt15393652",
     "imdb_rating": null,
-    "letterboxd_rating": 3.35,
+    "letterboxd_rating": 3.36,
     "letterboxd_url": "https://letterboxd.com/film/eismayer/",
     "screen_australia_url": "",
     "genres": [
@@ -36859,7 +36922,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:10.605027"
+    "added_at": "2026-12-14T16:58:16.881733"
   },
   {
     "title": "elesin oba, the king's horseman",
@@ -37064,7 +37127,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:01.195928"
+    "added_at": "2026-12-14T16:58:06.574256"
   },
   {
     "title": "four's a crowd",
@@ -37120,7 +37183,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:51.094345"
+    "added_at": "2026-12-14T16:57:55.650377"
   },
   {
     "title": "funny pages",
@@ -37381,7 +37444,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:12.871964"
+    "added_at": "2026-12-14T16:58:19.294178"
   },
   {
     "title": "honk for jesus. save your soul.",
@@ -37701,6 +37764,32 @@
     "added_at": "2026-10-26T07:38:06.947920"
   },
   {
+    "title": "jørgen leth",
+    "year": 2022,
+    "festivals": [
+      "Venice"
+    ],
+    "director": "Kasper Bech Dyg",
+    "synopsis": "Jørgen Leth looks back at more than 50 years as a filmmaker in a cheerful film, whose contagious enthusiasm initiates us in his special poetry.",
+    "poster_url": "posters/684280.jpg",
+    "tmdb_id": 684280,
+    "tmdb_rating": null,
+    "imdb_id": null,
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [],
+    "runtime_mins": 80,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:58:00.537441"
+  },
+  {
     "title": "klokkenluider",
     "year": 2022,
     "festivals": [
@@ -37961,7 +38050,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:30.389254"
+    "added_at": "2026-12-14T16:57:33.645346"
   },
   {
     "title": "love & mathematics",
@@ -38131,7 +38220,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:24.238605"
+    "added_at": "2026-12-14T16:58:31.431995"
   },
   {
     "title": "men",
@@ -38274,7 +38363,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:05.955267"
+    "added_at": "2026-12-14T16:58:11.779380"
   },
   {
     "title": "nightalk",
@@ -38937,7 +39026,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:16.751285"
+    "added_at": "2026-12-14T16:57:18.702439"
   },
   {
     "title": "santos - skin to skin",
@@ -39024,7 +39113,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:26.506779"
+    "added_at": "2026-12-14T16:58:33.988003"
   },
   {
     "title": "slash/back",
@@ -39431,7 +39520,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:21.285525"
+    "added_at": "2026-12-14T16:57:23.640136"
   },
   {
     "title": "the blue caftan",
@@ -39488,7 +39577,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:22.107317"
+    "added_at": "2026-12-14T16:58:29.121386"
   },
   {
     "title": "the colour of ink",
@@ -39632,7 +39721,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:28.089825"
+    "added_at": "2026-12-14T16:57:30.913514"
   },
   {
     "title": "the five devils",
@@ -39812,7 +39901,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:10.547705"
+    "added_at": "2026-12-14T16:57:12.824841"
   },
   {
     "title": "the kids in the hall: comedy punks",
@@ -39857,7 +39946,7 @@
     "tmdb_rating": 7.0,
     "imdb_id": "tt21376884",
     "imdb_rating": null,
-    "letterboxd_rating": 3.43,
+    "letterboxd_rating": 3.42,
     "letterboxd_url": "https://letterboxd.com/film/the-kiev-trial/",
     "screen_australia_url": "",
     "genres": [
@@ -39870,7 +39959,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:53.369474"
+    "added_at": "2026-12-14T16:57:58.104470"
   },
   {
     "title": "the kings of the world",
@@ -40189,7 +40278,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:03.493655"
+    "added_at": "2026-12-14T16:58:09.222653"
   },
   {
     "title": "the swearing jar",
@@ -40509,7 +40598,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:15.282011"
+    "added_at": "2026-12-14T16:58:21.686386"
   },
   {
     "title": "three tidy tigers tied a tie tighter",
@@ -40768,7 +40857,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:32.569465"
+    "added_at": "2026-12-14T16:57:36.125994"
   },
   {
     "title": "una femmina: the code of silence",
@@ -40924,7 +41013,7 @@
     "tmdb_rating": 7.2,
     "imdb_id": null,
     "imdb_rating": null,
-    "letterboxd_rating": 3.41,
+    "letterboxd_rating": 3.42,
     "letterboxd_url": "https://letterboxd.com/film/venice/",
     "screen_australia_url": "",
     "genres": [
@@ -40937,7 +41026,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:13.272563"
+    "added_at": "2026-12-14T16:57:15.263616"
   },
   {
     "title": "w. kamau bell",
@@ -41252,7 +41341,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:44.138720"
+    "added_at": "2026-12-14T16:57:48.038946"
   },
   {
     "title": "while we watched",
@@ -41295,7 +41384,7 @@
     "tmdb_rating": 5.4,
     "imdb_id": "tt21838736",
     "imdb_rating": null,
-    "letterboxd_rating": 3.41,
+    "letterboxd_rating": 3.4,
     "letterboxd_url": "https://letterboxd.com/film/wolf-and-dog/",
     "screen_australia_url": "",
     "genres": [
@@ -41308,7 +41397,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:19.860773"
+    "added_at": "2026-12-14T16:58:26.778860"
   },
   {
     "title": "zwigato",
@@ -41365,7 +41454,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:25.625415"
+    "added_at": "2026-12-14T16:56:22.580784"
   },
   {
     "title": "7 prisoners",
@@ -41394,7 +41483,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:44.194892"
+    "added_at": "2026-12-14T16:56:41.876164"
   },
   {
     "title": "Burning",
@@ -41910,7 +41999,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:49.605134"
+    "added_at": "2026-12-14T17:03:09.333915"
   },
   {
     "title": "all light, everywhere",
@@ -41994,7 +42083,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:27.945343"
+    "added_at": "2026-12-14T16:56:25.045472"
   },
   {
     "title": "anaïs in love",
@@ -42184,7 +42273,7 @@
     "tmdb_rating": 7.4,
     "imdb_id": "tt10365912",
     "imdb_rating": null,
-    "letterboxd_rating": 3.58,
+    "letterboxd_rating": 3.59,
     "letterboxd_url": "https://letterboxd.com/film/becoming-led-zeppelin/",
     "screen_australia_url": "",
     "genres": [
@@ -42198,7 +42287,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:16.358358"
+    "added_at": "2026-12-14T16:56:12.672793"
   },
   {
     "title": "bring your own brigade",
@@ -42238,7 +42327,7 @@
     "synopsis": "Captain Fedor Volkonogov works in law enforcement. He is on the good books of the management, and his colleagues respect him. But one day, his life abruptly changes: he is declared a criminal. The Captain manages to run away before he is arrested. Suddenly he turns into an outcast, whom his former colleagues search across the whole city. At night Volkonogov is visited by a messenger from the other world, who warns him that after death he will go hell and be tormented forever. But he has an opportunity to change his fate and get to paradise if he repents, and at least one person forgives him. The Captain embarks on his way to find forgiveness. But he cannot even fathom what tests are awaiting him on this way.",
     "poster_url": "posters/818621.jpg",
     "tmdb_id": 818621,
-    "tmdb_rating": 6.7,
+    "tmdb_rating": 6.8,
     "imdb_id": "tt13322726",
     "imdb_rating": null,
     "letterboxd_rating": 3.77,
@@ -42256,7 +42345,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:29:49.815371"
+    "added_at": "2026-12-14T16:55:47.210120"
   },
   {
     "title": "clara sola",
@@ -42371,7 +42460,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:48.807477"
+    "added_at": "2026-12-14T16:56:46.923801"
   },
   {
     "title": "cryptozoo",
@@ -42547,7 +42636,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:18.658785"
+    "added_at": "2026-12-14T16:56:15.164963"
   },
   {
     "title": "el gran movimiento",
@@ -42575,7 +42664,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:08.223162"
+    "added_at": "2026-12-14T16:57:10.185578"
   },
   {
     "title": "entre les vagues",
@@ -42861,7 +42950,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:20.995730"
+    "added_at": "2026-12-14T16:56:17.699958"
   },
   {
     "title": "hit the road",
@@ -42974,7 +43063,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:29:54.741016"
+    "added_at": "2026-12-14T16:55:52.372100"
   },
   {
     "title": "in front of your face",
@@ -43119,7 +43208,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:35.097789"
+    "added_at": "2026-12-14T16:56:32.259221"
   },
   {
     "title": "jane by charlotte",
@@ -43294,7 +43383,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:02.559607"
+    "added_at": "2026-12-14T16:57:04.189990"
   },
   {
     "title": "kimi (film)",
@@ -43421,7 +43510,7 @@
     "synopsis": "A young girl, passionate about fashion design, is mysteriously able to enter the 1960s where she encounters her idol, a dazzling wannabe singer. But 1960s London is not what it seems, and time seems to be falling apart with shady consequences.",
     "poster_url": "posters/576845.jpg",
     "tmdb_id": 576845,
-    "tmdb_rating": 7.3,
+    "tmdb_rating": 7.2,
     "imdb_id": "tt9639470",
     "imdb_rating": null,
     "letterboxd_rating": 3.47,
@@ -43439,7 +43528,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:13.973662"
+    "added_at": "2026-12-14T16:56:10.092630"
   },
   {
     "title": "le journal de tûoa",
@@ -43527,7 +43616,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:29:57.022321"
+    "added_at": "2026-12-14T16:55:54.778614"
   },
   {
     "title": "les magnétiques",
@@ -43595,7 +43684,7 @@
     "synopsis": "An intimate documentary that looks at the vicious cycles of drug addiction and street crime in one of the roughest parts of New Jersey.",
     "poster_url": "posters/854345.jpg",
     "tmdb_id": 854345,
-    "tmdb_rating": 8.0,
+    "tmdb_rating": 8.1,
     "imdb_id": "tt15119154",
     "imdb_rating": null,
     "letterboxd_rating": 4.3,
@@ -43612,7 +43701,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:23.273734"
+    "added_at": "2026-12-14T16:56:20.210046"
   },
   {
     "title": "lingui, the sacred bonds",
@@ -43680,7 +43769,7 @@
     "synopsis": "Tonya is a bus-driver in a village on the outskirts of Nalchik, a modest city in the republic of Kabardino-Balkaria. Together with her daughter, Tonya is eagerly awaiting the return of her only son, who is fighting for a Russian private military contractor in Syria. When Tonya is told that he has been killed in action, she refuses to believe it. She is sure that there was a mistake and her son is alive. She begins a grueling public battle with the contractor and the authorities, demanding the return of her son. When it becomes obvious that all efforts to silence Tonya are fruitless, a strange young man arrives on her doorstep...",
     "poster_url": "posters/766428.jpg",
     "tmdb_id": 766428,
-    "tmdb_rating": 6.2,
+    "tmdb_rating": 5.9,
     "imdb_id": "tt15117922",
     "imdb_rating": null,
     "letterboxd_rating": 3.52,
@@ -43696,7 +43785,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:51.114220"
+    "added_at": "2026-12-14T16:56:51.526243"
   },
   {
     "title": "marvelous and the black hole",
@@ -43952,7 +44041,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:29:59.311967"
+    "added_at": "2026-12-14T16:55:57.457843"
   },
   {
     "title": "mondocane",
@@ -43983,7 +44072,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:57.927422"
+    "added_at": "2026-12-14T16:56:58.961010"
   },
   {
     "title": "moneyboys",
@@ -44315,7 +44404,7 @@
     "tmdb_rating": 10.0,
     "imdb_id": "tt3785036",
     "imdb_rating": null,
-    "letterboxd_rating": 3.59,
+    "letterboxd_rating": 3.6,
     "letterboxd_url": "https://letterboxd.com/film/on-the-job-the-missing-8/",
     "screen_australia_url": "",
     "genres": [
@@ -44330,7 +44419,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:01.597514"
+    "added_at": "2026-12-14T16:56:00.151036"
   },
   {
     "title": "once upon a time in calcutta",
@@ -44358,7 +44447,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:37.325504"
+    "added_at": "2026-12-14T16:56:34.629478"
   },
   {
     "title": "onoda: 10,000 nights in the jungle",
@@ -44477,7 +44566,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:53.387005"
+    "added_at": "2026-12-14T16:56:54.078073"
   },
   {
     "title": "paka (river of blood)",
@@ -45080,7 +45169,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:46.495952"
+    "added_at": "2026-12-14T16:56:44.379111"
   },
   {
     "title": "the card counter",
@@ -45109,7 +45198,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:29:52.214830"
+    "added_at": "2026-12-14T16:55:49.850120"
   },
   {
     "title": "the catholic school",
@@ -45140,7 +45229,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:06.121098"
+    "added_at": "2026-12-14T16:56:05.011328"
   },
   {
     "title": "the desperate hour",
@@ -45339,7 +45428,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:32.801382"
+    "added_at": "2026-12-14T16:56:29.670465"
   },
   {
     "title": "the inner cage",
@@ -45368,7 +45457,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:08.577644"
+    "added_at": "2026-12-14T16:56:07.569189"
   },
   {
     "title": "the king of all the world",
@@ -45425,7 +45514,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:03.863791"
+    "added_at": "2026-12-14T16:56:02.628988"
   },
   {
     "title": "the last mark",
@@ -45598,7 +45687,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:39.623958"
+    "added_at": "2026-12-14T16:56:37.087312"
   },
   {
     "title": "the pink cloud",
@@ -45973,7 +46062,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:55.636866"
+    "added_at": "2026-12-14T16:56:56.549266"
   },
   {
     "title": "titane",
@@ -46201,7 +46290,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:29:45.369430"
+    "added_at": "2026-12-14T16:55:44.889047"
   },
   {
     "title": "vera dreams of the sea",
@@ -46213,7 +46302,7 @@
     "synopsis": "Vera is a middle-aged sign language interpreter, whose life is disrupted by her husband's suicide who has to face the raw reality of going against the deep-seated gender issues of our times.",
     "poster_url": "posters/854569.jpg",
     "tmdb_id": 854569,
-    "tmdb_rating": 10.0,
+    "tmdb_rating": 6.7,
     "imdb_id": "tt10166880",
     "imdb_rating": null,
     "letterboxd_rating": 3.44,
@@ -46230,7 +46319,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:30:41.926872"
+    "added_at": "2026-12-14T16:56:39.469264"
   },
   {
     "title": "we're all going to the world's fair",
@@ -46465,34 +46554,6 @@
     "added_at": "2026-10-26T07:36:12.832915"
   },
   {
-    "title": "women's tales",
-    "year": 2021,
-    "festivals": [
-      "Venice"
-    ],
-    "director": "Jiang Ping, Niu Ben",
-    "synopsis": "The seaside girl, Coconut Sister, who was obsessed with dance, married early because she had not yet overcome poverty. Unexpectedly, her husband passed away, and she endured hardships to raise her naturally mentally retarded eldest daughter and adopted daughter Xiaofeng. After passing the college entrance examination, Xiao Feng became confused in love. After painful reflection, she became a female entrepreneur and eventually trained the third generation to become ballet dancers with her mother.",
-    "poster_url": "posters/1398960.jpg",
-    "tmdb_id": 1398960,
-    "tmdb_rating": null,
-    "imdb_id": null,
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/womens-tales/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 106,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-09T09:31:07.263777"
-  },
-  {
     "title": "writing with fire",
     "year": 2021,
     "festivals": [
@@ -46575,7 +46636,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:04.878681"
+    "added_at": "2026-12-14T16:57:06.714921"
   },
   {
     "title": "zalava",
@@ -46590,7 +46651,7 @@
     "tmdb_rating": 5.8,
     "imdb_id": "tt13617580",
     "imdb_rating": null,
-    "letterboxd_rating": 3.15,
+    "letterboxd_rating": 3.16,
     "letterboxd_url": "https://letterboxd.com/film/zalava/",
     "screen_australia_url": "",
     "genres": [
@@ -46604,7 +46665,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:31:00.287121"
+    "added_at": "2026-12-14T16:57:01.538089"
   },
   {
     "title": "zero fucks given",
@@ -56283,7 +56344,7 @@
     "distributor_intl": "IFC Films",
     "sales_agent": "Beta Cinema",
     "producers": [],
-    "added_at": "2026-11-09T09:37:24.124694"
+    "added_at": "2026-12-14T17:03:19.154463"
   },
   {
     "title": "Blackbird",
@@ -56943,7 +57004,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:35.674279"
+    "added_at": "2026-12-14T17:02:51.798005"
   },
   {
     "title": "all about yves",
@@ -57057,7 +57118,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:38.108267"
+    "added_at": "2026-12-14T17:02:54.522844"
   },
   {
     "title": "ang hupa",
@@ -57576,35 +57637,6 @@
     "added_at": "2026-04-20T11:53:48.357421"
   },
   {
-    "title": "bárbara paz",
-    "year": 2019,
-    "festivals": [
-      "Venice"
-    ],
-    "director": "Jennifer Liao",
-    "synopsis": "Barbara wants nothing more than to be a grandmother. When her son, Ethan, meets Kendall, a divorced mother of two, Barbara quickly becomes an ever-present force in their lives. Unannounced visits escalate to murder, and Barbara will do anything to protect her relationship with her grandchildren. With her life in danger, Kendall must outsmart her mother-in-law to save her children and expose Barbara for who she really is… before it’s too late.",
-    "poster_url": "posters/657630.jpg",
-    "tmdb_id": 657630,
-    "tmdb_rating": 5.9,
-    "imdb_id": "tt11457274",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Thriller",
-      "TV Movie"
-    ],
-    "runtime_mins": 87,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-09T09:28:15.898927"
-  },
-  {
     "title": "calm with horses",
     "year": 2019,
     "festivals": [
@@ -57659,7 +57691,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:40.424700"
+    "added_at": "2026-12-14T17:02:57.080845"
   },
   {
     "title": "cannes",
@@ -58489,7 +58521,7 @@
     "distributor_intl": "",
     "sales_agent": "Alchemy Bros.",
     "producers": [],
-    "added_at": "2026-12-07T11:07:54.936742"
+    "added_at": "2026-12-14T17:02:59.367634"
   },
   {
     "title": "hatsukoi",
@@ -60011,7 +60043,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:42.664311"
+    "added_at": "2026-12-14T17:03:01.722769"
   },
   {
     "title": "once in trubchevsk",
@@ -60326,7 +60358,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:44.831988"
+    "added_at": "2026-12-14T17:03:04.063288"
   },
   {
     "title": "portrait of a lady on fire",
@@ -62365,7 +62397,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:47.201851"
+    "added_at": "2026-12-14T17:03:06.723051"
   },
   {
     "title": "utah",
@@ -63079,7 +63111,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:37:26.443697"
+    "added_at": "2026-12-14T17:03:21.763057"
   },
   {
     "title": "Top Knot Detective",
@@ -70081,7 +70113,7 @@
     "distributor_intl": "Kino Lorber",
     "sales_agent": "Memento International",
     "producers": [],
-    "added_at": "2026-11-09T09:37:28.673976"
+    "added_at": "2026-12-14T17:03:24.202394"
   },
   {
     "title": "Wolfe",
@@ -80522,35 +80554,6 @@
     "added_at": "2026-10-12T08:57:49.813214"
   },
   {
-    "title": "embrace of the serpent",
-    "year": 2016,
-    "festivals": [
-      "Sundance"
-    ],
-    "director": "Ciro Guerra",
-    "synopsis": "The epic story of the first contact, encounter, approach, betrayal and, eventually, life-transcending friendship, between Karamakate, an Amazonian shaman, last survivor of his people, and two scientists that, over the course of 40 years, travel through the Amazon in search of a sacred plant that can heal them. Inspired by the journals of the first explorers of the Colombian Amazon, Theodor Koch-Grunberg and Richard Evans Schultes.",
-    "poster_url": "posters/336808.jpg",
-    "tmdb_id": 336808,
-    "tmdb_rating": 7.7,
-    "imdb_id": "tt4285496",
-    "imdb_rating": null,
-    "letterboxd_rating": 4.22,
-    "letterboxd_url": "https://letterboxd.com/film/embrace-of-the-serpent/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "Adventure"
-    ],
-    "runtime_mins": 125,
-    "revenue": 1320005,
-    "budget": 1400000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:05:34.244786"
-  },
-  {
     "title": "everybody wants some",
     "year": 2016,
     "festivals": [
@@ -89077,6 +89080,35 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-08-03T06:37:32.951487"
+  },
+  {
+    "title": "el abrazo de la serpiente",
+    "year": 2015,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Ciro Guerra",
+    "synopsis": "The epic story of the first contact, encounter, approach, betrayal and, eventually, life-transcending friendship, between Karamakate, an Amazonian shaman, last survivor of his people, and two scientists that, over the course of 40 years, travel through the Amazon in search of a sacred plant that can heal them. Inspired by the journals of the first explorers of the Colombian Amazon, Theodor Koch-Grunberg and Richard Evans Schultes.",
+    "poster_url": "posters/336808.jpg",
+    "tmdb_id": 336808,
+    "tmdb_rating": 7.7,
+    "imdb_id": "tt4285496",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "Adventure"
+    ],
+    "runtime_mins": 125,
+    "revenue": 1320005,
+    "budget": 1400000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:49.635700"
   },
   {
     "title": "eva doesn't sleep",
@@ -100274,34 +100306,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-04-27T12:55:23.729212"
-  },
-  {
-    "title": "bruce labruce",
-    "year": 2013,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "Angélique Bosio",
-    "synopsis": "The Advocate for Fagdom unites the puzzle pieces one by one. Testimonies are combined with rare archive images. Art galeries present movie extracts that are succeeded by images shot on location. And the other way round. Writers, film makers, art galeries owners, actors and actresses, photographers, producers, friends and loved ones all join in a game of interpretation, analysis or simple anecdotes. John Waters, Bruce Benderson, Harmony Korine, Gus Van Sant, Richard Kern, Rick Castro and others deliver their impressions, theories and confessions. Everything blends into the fascinating portrait of a singular person blessed with singular talents. A complex personality at war not with a system but all systems. The portrait of a man constantly moving between his punk attitude and extreme sensibility.",
-    "poster_url": "posters/113985.jpg",
-    "tmdb_id": 113985,
-    "tmdb_rating": 6.0,
-    "imdb_id": "tt1695807",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Documentary"
-    ],
-    "runtime_mins": 91,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:39:07.247730"
   },
   {
     "title": "burt's buzz",
@@ -112593,35 +112597,6 @@
     "added_at": "2026-11-16T09:54:30.065958"
   },
   {
-    "title": "even the rain",
-    "year": 2011,
-    "festivals": [
-      "Berlin"
-    ],
-    "director": "Icíar Bollaín",
-    "synopsis": "As a director and his crew shoot a controversial film about Christopher Columbus in Cochabamba, Bolivia, local people rise up against plans to privatize the water supply.",
-    "poster_url": "posters/53596.jpg",
-    "tmdb_id": 53596,
-    "tmdb_rating": 7.0,
-    "imdb_id": "tt1422032",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.56,
-    "letterboxd_url": "https://letterboxd.com/film/even-the-rain/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "History"
-    ],
-    "runtime_mins": 103,
-    "revenue": null,
-    "budget": 10600000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:04:15.124319"
-  },
-  {
     "title": "fable of the fish",
     "year": 2011,
     "festivals": [
@@ -112850,34 +112825,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-23T10:34:25.037242"
-  },
-  {
-    "title": "gus van sant",
-    "year": 2011,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "Gus Van Sant",
-    "synopsis": "The life and struggles of a notorious rock musician seeping into a pit of loneliness whose everyday life involves friends and family seeking financial aid and favors, inspired by rock music legend Kurt Cobain and his final hours.",
-    "poster_url": "posters/1665.jpg",
-    "tmdb_id": 1665,
-    "tmdb_rating": 5.6,
-    "imdb_id": "tt0403217",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 97,
-    "revenue": 1900000,
-    "budget": 5000000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:34:05.884452"
   },
   {
     "title": "hanaan",
@@ -114331,34 +114278,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-23T10:33:44.458081"
-  },
-  {
-    "title": "nuri bilge ceylan",
-    "year": 2011,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "Nuri Bilge Ceylan",
-    "synopsis": "A young man from rural Turkey arrives in Istanbul with dreams of working on a ship and stays with a cousin while he searches for work. Over time, the former’s struggles to find employment and the latter’s troubles and disappointments strain their relationship and living situation.",
-    "poster_url": "posters/31026.jpg",
-    "tmdb_id": 31026,
-    "tmdb_rating": 7.1,
-    "imdb_id": "tt0346094",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 106,
-    "revenue": 767337,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:34:03.813749"
   },
   {
     "title": "o abismo prateado",
@@ -116518,36 +116437,6 @@
     "added_at": "2026-11-23T10:34:44.681874"
   },
   {
-    "title": "viva riva!",
-    "year": 2011,
-    "festivals": [
-      "Berlin"
-    ],
-    "director": "Djo Munga",
-    "synopsis": "Riva is a small time operator who has just returned to his hometown of Kinshasa, Congo after a decade away with a major score: a fortune in hijacked gasoline. Wads of cash in hand and out for a good time, Riva is soon entranced by beautiful night club denizen Nora, the kept woman of a local gangster.",
-    "poster_url": "posters/63946.jpg",
-    "tmdb_id": 63946,
-    "tmdb_rating": 5.3,
-    "imdb_id": "tt1723120",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.25,
-    "letterboxd_url": "https://letterboxd.com/film/viva-riva/",
-    "screen_australia_url": "",
-    "genres": [
-      "Action",
-      "Drama",
-      "Thriller"
-    ],
-    "runtime_mins": 96,
-    "revenue": 43880,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:04:23.529884"
-  },
-  {
     "title": "w.e.",
     "year": 2011,
     "festivals": [
@@ -116980,7 +116869,7 @@
     "distributor_intl": "Sony Pictures Classics",
     "sales_agent": "Memento Films International",
     "producers": [],
-    "added_at": "2026-11-09T09:37:33.072700"
+    "added_at": "2026-12-14T17:03:29.185709"
   },
   {
     "title": "Blame",
@@ -118065,6 +117954,34 @@
     "added_at": "2026-11-23T10:31:49.637098"
   },
   {
+    "title": "bruce labruce",
+    "year": 2010,
+    "festivals": [
+      "Toronto"
+    ],
+    "director": "Angélique Bosio",
+    "synopsis": "The Advocate for Fagdom unites the puzzle pieces one by one. Testimonies are combined with rare archive images. Art galeries present movie extracts that are succeeded by images shot on location. And the other way round. Writers, film makers, art galeries owners, actors and actresses, photographers, producers, friends and loved ones all join in a game of interpretation, analysis or simple anecdotes. John Waters, Bruce Benderson, Harmony Korine, Gus Van Sant, Richard Kern, Rick Castro and others deliver their impressions, theories and confessions. Everything blends into the fascinating portrait of a singular person blessed with singular talents. A complex personality at war not with a system but all systems. The portrait of a man constantly moving between his punk attitude and extreme sensibility.",
+    "poster_url": "posters/113985.jpg",
+    "tmdb_id": 113985,
+    "tmdb_rating": 6.0,
+    "imdb_id": "tt1695807",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Documentary"
+    ],
+    "runtime_mins": 91,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:16.296645"
+  },
+  {
     "title": "bunraku",
     "year": 2010,
     "festivals": [
@@ -118642,6 +118559,35 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-09-28T08:24:06.750716"
+  },
+  {
+    "title": "even the rain",
+    "year": 2010,
+    "festivals": [
+      "Toronto"
+    ],
+    "director": "Icíar Bollaín",
+    "synopsis": "As a director and his crew shoot a controversial film about Christopher Columbus in Cochabamba, Bolivia, local people rise up against plans to privatize the water supply.",
+    "poster_url": "posters/53596.jpg",
+    "tmdb_id": 53596,
+    "tmdb_rating": 7.0,
+    "imdb_id": "tt1422032",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.56,
+    "letterboxd_url": "https://letterboxd.com/film/even-the-rain/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "runtime_mins": 103,
+    "revenue": null,
+    "budget": 10600000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:11.275777"
   },
   {
     "title": "fire of conscience",
@@ -119365,32 +119311,6 @@
     "added_at": "2026-11-23T10:30:49.557225"
   },
   {
-    "title": "jørgen leth",
-    "year": 2010,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "Kasper Bech Dyg",
-    "synopsis": "Jørgen Leth looks back at more than 50 years as a filmmaker in a cheerful film, whose contagious enthusiasm initiates us in his special poetry.",
-    "poster_url": "posters/684280.jpg",
-    "tmdb_id": 684280,
-    "tmdb_rating": null,
-    "imdb_id": null,
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [],
-    "runtime_mins": 80,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:31:20.475312"
-  },
-  {
     "title": "kinshasa",
     "year": 2010,
     "festivals": [
@@ -119562,6 +119482,34 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:53:44.547749"
+  },
+  {
+    "title": "lee chang-dong",
+    "year": 2010,
+    "festivals": [
+      "Toronto"
+    ],
+    "director": "Alain Mazars",
+    "synopsis": "A portrait of the South Korean screenwriter, director and producer Lee Chang-Dong through his work, this documentary provides a thematic analysis of his films, most of which have been selected for and received awards at the Cannes Film Festival.",
+    "poster_url": "posters/953536.jpg",
+    "tmdb_id": 953536,
+    "tmdb_rating": 7.5,
+    "imdb_id": "tt22457818",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Documentary"
+    ],
+    "runtime_mins": 100,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:06.352978"
   },
   {
     "title": "legend of the fist: the return of chen zhen",
@@ -120049,6 +119997,34 @@
     "added_at": "2026-11-23T10:30:06.062211"
   },
   {
+    "title": "nuri bilge ceylan",
+    "year": 2010,
+    "festivals": [
+      "Toronto"
+    ],
+    "director": "Nuri Bilge Ceylan",
+    "synopsis": "A young man from rural Turkey arrives in Istanbul with dreams of working on a ship and stays with a cousin while he searches for work. Over time, the former’s struggles to find employment and the latter’s troubles and disappointments strain their relationship and living situation.",
+    "poster_url": "posters/31026.jpg",
+    "tmdb_id": 31026,
+    "tmdb_rating": 7.1,
+    "imdb_id": "tt0346094",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 106,
+    "revenue": 767337,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:08.811641"
+  },
+  {
     "title": "obselidia",
     "year": 2010,
     "festivals": [
@@ -120162,32 +120138,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-23T10:33:22.756151"
-  },
-  {
-    "title": "patricio guzmán",
-    "year": 2010,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "Boris Nicot",
-    "synopsis": "A portrait of the filmmaker Patricio Guzmán.",
-    "poster_url": "",
-    "tmdb_id": 314516,
-    "tmdb_rating": null,
-    "imdb_id": "tt4008814",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [],
-    "runtime_mins": 100,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:30:08.281377"
   },
   {
     "title": "picco",
@@ -120909,34 +120859,6 @@
     "added_at": "2026-11-23T10:33:27.022279"
   },
   {
-    "title": "svet-ake",
-    "year": 2010,
-    "festivals": [
-      "Directors Fortnight"
-    ],
-    "director": "Aktan Arym Kubat",
-    "synopsis": "The main hero of the film is an electrician with a far greater effect on the people around him than his job defines. He is the last link in a huge energetic system and he becomes the binding bridge between the geopolitical problems of post-soviet space and the common people. The economic devastation of the country had an enormous impact on the industrial workers and yet despite the upheaval, these people did not seize to love and suffer, to have and be friends and to enjoy their lives. In particular our resilient electrician, who possesses a wonderful and open heart. He not only brings electric light (which is often out) to the lives of the inhabitants of this small city, but he also spreads the light of love, loyalty, life and mainly laughter.",
-    "poster_url": "posters/58859.jpg",
-    "tmdb_id": 58859,
-    "tmdb_rating": 5.1,
-    "imdb_id": "tt1646979",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.41,
-    "letterboxd_url": "https://letterboxd.com/film/svet-ake/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 80,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-30T10:58:50.412553"
-  },
-  {
     "title": "tears of gaza",
     "year": 2010,
     "festivals": [
@@ -121487,6 +121409,34 @@
     "added_at": "2026-09-28T08:24:15.243632"
   },
   {
+    "title": "the light thief",
+    "year": 2010,
+    "festivals": [
+      "Toronto"
+    ],
+    "director": "Aktan Arym Kubat",
+    "synopsis": "The main hero of the film is an electrician with a far greater effect on the people around him than his job defines. He is the last link in a huge energetic system and he becomes the binding bridge between the geopolitical problems of post-soviet space and the common people. The economic devastation of the country had an enormous impact on the industrial workers and yet despite the upheaval, these people did not seize to love and suffer, to have and be friends and to enjoy their lives. In particular our resilient electrician, who possesses a wonderful and open heart. He not only brings electric light (which is often out) to the lives of the inhabitants of this small city, but he also spreads the light of love, loyalty, life and mainly laughter.",
+    "poster_url": "posters/58859.jpg",
+    "tmdb_id": 58859,
+    "tmdb_rating": 5.1,
+    "imdb_id": "tt1646979",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.41,
+    "letterboxd_url": "https://letterboxd.com/film/the-light-thief/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 80,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:13.637628"
+  },
+  {
     "title": "the myth of the american sleepover",
     "year": 2010,
     "festivals": [
@@ -121951,6 +121901,36 @@
     "added_at": "2026-09-28T08:23:30.749422"
   },
   {
+    "title": "tran anh hung",
+    "year": 2010,
+    "festivals": [
+      "Toronto"
+    ],
+    "director": "Matt Peters",
+    "synopsis": "After discovering he has powers, 11-year-old Jonathan Kent and assassin-turned-Boy-Wonder Damian Wayne must join forces to rescue their fathers (Superman & Batman) and save the planet from the malevolent alien force known as Starro.",
+    "poster_url": "posters/886396.jpg",
+    "tmdb_id": 886396,
+    "tmdb_rating": 7.7,
+    "imdb_id": "tt21197740",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "runtime_mins": 80,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:04.177927"
+  },
+  {
     "title": "tuesday, after christmas",
     "year": 2010,
     "festivals": [
@@ -122149,6 +122129,36 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-23T10:31:40.918209"
+  },
+  {
+    "title": "viva riva!",
+    "year": 2010,
+    "festivals": [
+      "Toronto"
+    ],
+    "director": "Djo Munga",
+    "synopsis": "Riva is a small time operator who has just returned to his hometown of Kinshasa, Congo after a decade away with a major score: a fortune in hijacked gasoline. Wads of cash in hand and out for a good time, Riva is soon entranced by beautiful night club denizen Nora, the kept woman of a local gangster.",
+    "poster_url": "posters/63946.jpg",
+    "tmdb_id": 63946,
+    "tmdb_rating": 5.3,
+    "imdb_id": "tt1723120",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.25,
+    "letterboxd_url": "https://letterboxd.com/film/viva-riva/",
+    "screen_australia_url": "",
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "runtime_mins": 96,
+    "revenue": 43880,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:18.585438"
   },
   {
     "title": "víctor erice",
@@ -122923,7 +122933,7 @@
     "distributor_intl": "Kino Lorber",
     "sales_agent": "Memento Films International",
     "producers": [],
-    "added_at": "2026-11-09T09:37:30.861990"
+    "added_at": "2026-12-14T17:03:26.633464"
   },
   {
     "title": "Stolen",
@@ -126138,7 +126148,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-12-07T11:07:50.789114"
+    "added_at": "2026-12-14T17:02:47.128601"
   },
   {
     "title": "navidad",
@@ -129425,7 +129435,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-12-07T11:07:48.764917"
+    "added_at": "2026-12-14T17:02:44.832802"
   },
   {
     "title": "de la guerre",
@@ -147346,10 +147356,10 @@
     "added_at": "2026-12-07T11:01:37.615977"
   },
   {
-    "title": "cache cache",
+    "title": "cache-cache",
     "year": 2005,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "John Polson",
     "synopsis": "David Callaway tries to piece together his life in the wake of his wife's suicide and has been left to raise his nine-year-old daughter, Emily on his own. David is at first amused to discover that Emily has created an imaginary friend named 'Charlie', but it isn't long before 'Charlie' develops a sinister and violent side, and as David struggles with his daughter's growing emotional problems, he comes to the frightening realisation that 'Charlie' isn't just a figment of Emily's imagination.",
@@ -147372,7 +147382,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:58:01.526451"
+    "added_at": "2026-12-14T16:55:35.502973"
   },
   {
     "title": "caché (film)",
@@ -147461,6 +147471,36 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-04-20T10:37:09.188538"
+  },
+  {
+    "title": "cannes film festival",
+    "year": 2005,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Harvey Frost",
+    "synopsis": "A comedic murder mystery set in the middle of the Cannes Film Fest. Amidst the bumbling and drama, twists and turns emerge.",
+    "poster_url": "posters/1017815.jpg",
+    "tmdb_id": 1017815,
+    "tmdb_rating": 8.0,
+    "imdb_id": "tt0245301",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "TV Movie"
+    ],
+    "runtime_mins": 100,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:24.017258"
   },
   {
     "title": "crossing the bridge: the sound of istanbul",
@@ -148210,6 +148250,34 @@
     "added_at": "2026-11-16T09:50:23.780329"
   },
   {
+    "title": "gus van sant",
+    "year": 2005,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Gus Van Sant",
+    "synopsis": "The life and struggles of a notorious rock musician seeping into a pit of loneliness whose everyday life involves friends and family seeking financial aid and favors, inspired by rock music legend Kurt Cobain and his final hours.",
+    "poster_url": "posters/1665.jpg",
+    "tmdb_id": 1665,
+    "tmdb_rating": 5.6,
+    "imdb_id": "tt0403217",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 97,
+    "revenue": 1900000,
+    "budget": 5000000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:26.182712"
+  },
+  {
     "title": "happy endings (film)",
     "year": 2005,
     "festivals": [
@@ -148614,6 +148682,35 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:22:33.692999"
+  },
+  {
+    "title": "kim ki-duk",
+    "year": 2005,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Kim Ki-duk",
+    "synopsis": "Mute Hee-Jin is working as a clerk in a fishing resort in the Korean wilderness; selling baits, food and occasionally her body to the fishing tourists. One day she falls in love with Hyun-Shik, who is on the run from the police, and rescues him with a fish hook when he tries to commit suicide.",
+    "poster_url": "posters/8653.jpg",
+    "tmdb_id": 8653,
+    "tmdb_rating": 6.9,
+    "imdb_id": "tt0255589",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "runtime_mins": 90,
+    "revenue": 24963,
+    "budget": 50000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:28.512585"
   },
   {
     "title": "kirikou and the wild beasts",
@@ -151379,10 +151476,10 @@
     "added_at": "2026-09-21T07:49:18.021013"
   },
   {
-    "title": "the president’s last bang",
+    "title": "the president's last bang",
     "year": 2005,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Im Sang-soo",
     "synopsis": "On October 26, 1979, President Park Chung-hee, who had ruled South Korea since 1961, was assassinated by his director of intelligence. The film depicts the events of that night.",
@@ -151391,7 +151488,7 @@
     "tmdb_rating": 6.5,
     "imdb_id": "tt0445396",
     "imdb_rating": null,
-    "letterboxd_rating": 3.61,
+    "letterboxd_rating": 3.6,
     "letterboxd_url": "https://letterboxd.com/film/the-presidents-last-bang/",
     "screen_australia_url": "",
     "genres": [
@@ -151406,7 +151503,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:58:03.644574"
+    "added_at": "2026-12-14T16:55:37.879394"
   },
   {
     "title": "the puffy chair",
@@ -151785,7 +151882,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-02T08:56:38.168103"
+    "added_at": "2026-12-14T16:55:30.793286"
   },
   {
     "title": "to paint or make love",
@@ -151847,10 +151944,10 @@
     "added_at": "2026-09-21T07:45:54.668001"
   },
   {
-    "title": "travaux, on sait quand ça commence…",
+    "title": "travaux, on sait quand ça commence...",
     "year": 2005,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Brigitte Roüan",
     "synopsis": "Chantal, an advocate involved in defending homeless illegal immigrant, decides to refurbish her flat. Following her convictions she calls Columbian workers led by an unforeseeable architect. In the mean time a former client decides he is in love with her, her son and daughter are becoming nearly homeless since the flat's walls are demolished, the architect has new plans every day, an irregular workers fall in love with Chantal too and dance with her daughter, Martin (the son) still continue to roller blade around... Could the works go forward in this mess?",
@@ -151872,7 +151969,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:58:05.820795"
+    "added_at": "2026-12-14T16:55:40.213405"
   },
   {
     "title": "trudell",
@@ -152363,10 +152460,10 @@
     "added_at": "2026-09-21T07:46:50.178945"
   },
   {
-    "title": "who’s camus anyway ?",
+    "title": "who’s camus anyway?",
     "year": 2005,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Mitsuo Yanagimachi",
     "synopsis": "A group of eccentric students decide to make a movie. But, when their star suddenly quits, this witty ensemble cast begins to live the film, including murder, deception and true love.",
@@ -152389,7 +152486,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:58:07.845901"
+    "added_at": "2026-12-14T16:55:42.478820"
   },
   {
     "title": "william eggleston in the real world",
@@ -152504,6 +152601,34 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-12-07T11:01:27.074950"
+  },
+  {
+    "title": "yasujirō ozu",
+    "year": 2005,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Abbas Kiarostami",
+    "synopsis": "Finding himself in a house in the north of Iran by the Caspian Sea, the director picked up his handheld DV camera and began filming the seemingly anodyne events happening on the 500 metres of beach in front of his house—a piece of wood toyed with by the waves, people walking by the sea, indistinct shapes on a wintry beach or noisy ducks.",
+    "poster_url": "posters/126004.jpg",
+    "tmdb_id": 126004,
+    "tmdb_rating": 6.1,
+    "imdb_id": "tt0409965",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Documentary"
+    ],
+    "runtime_mins": 74,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:33.194514"
   },
   {
     "title": "zim and co.",
@@ -153219,10 +153344,10 @@
     "added_at": "2026-11-23T10:27:39.154003"
   },
   {
-    "title": "a vot’ bon coeur",
+    "title": "a vot' bon cœur",
     "year": 2004,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Paul Vecchiali",
     "synopsis": "French independent director Paul Vecchiali playfully bites the hand that periodically feeds him (and many of the nation's other creative filmmakers) in this dark comedy. Writer and director Vecchiali stars as a moviemaker named Paul Vecchiali, who is trying to complete his latest project, a dramatic love story about a young couple whose relationship is complicated by the man's addiction to drugs. Short on funds, Vecchiali approaches the National Cinema Center, who offer loans and grants to independent filmmakers whom they believe are deserving. The NCC is less than impressed with Vecchiali's latest script, and they turn him down, just as they have done a number of times in the past. Angry and determined that the NCC will never break the spirit of another director, Vecchiali and his crew block out a plan to assassinate the nine members of the funding board, though the press and public seem more bemused than outraged by the sudden rash of killings.",
@@ -153232,7 +153357,7 @@
     "imdb_id": "tt0388559",
     "imdb_rating": null,
     "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/a-vot-bon-coeur/",
+    "letterboxd_url": "https://letterboxd.com/film/a-vot-bon-cur/",
     "screen_australia_url": "",
     "genres": [
       "Comedy"
@@ -153244,7 +153369,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:57:50.891155"
+    "added_at": "2026-12-14T16:55:14.650244"
   },
   {
     "title": "after the day before",
@@ -153475,34 +153600,6 @@
     "added_at": "2026-11-23T10:27:20.902694"
   },
   {
-    "title": "babae sa breakwater",
-    "year": 2004,
-    "festivals": [
-      "Directors Fortnight"
-    ],
-    "director": "Mario O'Hara",
-    "synopsis": "Two brothers migrate to a city to escape the violence in their village, but the city's leader has other plans in mind for them.",
-    "poster_url": "posters/215698.jpg",
-    "tmdb_id": 215698,
-    "tmdb_rating": 9.0,
-    "imdb_id": "tt0412473",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/babae-sa-breakwater/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 127,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-30T10:57:53.160626"
-  },
-  {
     "title": "be here to love me",
     "year": 2004,
     "festivals": [
@@ -153731,7 +153828,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-10-12T08:45:05.862580"
+    "added_at": "2026-12-14T16:55:05.333855"
   },
   {
     "title": "casuistry: the art of killing a cat",
@@ -153938,10 +154035,10 @@
     "added_at": "2026-11-23T10:20:45.987013"
   },
   {
-    "title": "dans les champs de bataille (maarek hob)",
+    "title": "dans les champs de bataille",
     "year": 2004,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Danielle Arbid",
     "synopsis": "Lina, a young girl in war-torn Beirut, finds an ally and friend in Sihan, her domineering aunt's maid. Sihan shows Lina what her life could be like, but tests the girl's limits when she asks her to help plot her escape from the city.",
@@ -153964,7 +154061,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:57:55.356668"
+    "added_at": "2026-12-14T16:55:17.002714"
   },
   {
     "title": "darwin's nightmare",
@@ -155411,34 +155508,6 @@
     "added_at": "2026-11-23T10:27:29.553135"
   },
   {
-    "title": "l’odore del sangue",
-    "year": 2004,
-    "festivals": [
-      "Directors Fortnight"
-    ],
-    "director": "Mario Martone",
-    "synopsis": "A couple of bourgeois intellectuals, Carlo and Silvia, have been married for twenty years. While she lives in their flat in Rome, he spends most of his time in the country house where he writes his books, openly living with his younger lover, Lù. In return, Carlo has long accepted that her wife may have lovers, but her volatile relationship with a young neo-fascist suddenly rekindles his jealousy.",
-    "poster_url": "posters/62027.jpg",
-    "tmdb_id": 62027,
-    "tmdb_rating": 5.6,
-    "imdb_id": "tt0374916",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/lodore-del-sangue/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 100,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-30T10:57:57.328291"
-  },
-  {
     "title": "ma mère",
     "year": 2004,
     "festivals": [
@@ -155928,7 +155997,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:32:31.164968"
+    "added_at": "2026-12-14T17:02:42.354523"
   },
   {
     "title": "my summer of love",
@@ -156422,6 +156491,32 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-10-05T08:26:52.897564"
+  },
+  {
+    "title": "patricio guzmán",
+    "year": 2004,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Boris Nicot",
+    "synopsis": "A portrait of the filmmaker Patricio Guzmán.",
+    "poster_url": "",
+    "tmdb_id": 314516,
+    "tmdb_rating": null,
+    "imdb_id": "tt4008814",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [],
+    "runtime_mins": 100,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:12.425472"
   },
   {
     "title": "phil the alien",
@@ -157137,35 +157232,6 @@
     "added_at": "2026-11-16T09:21:21.919408"
   },
   {
-    "title": "the barbarian invasions",
-    "year": 2004,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "Denys Arcand",
-    "synopsis": "In this belated sequel to 'The Decline of the American Empire', middle-aged Montreal college professor, Remy, learns that he is dying of liver cancer. His ex-wife, Louise, asks their estranged son, Sebastian, a successful businessman living in London, to come home. Sebastian makes the impossible happen, using his contacts and disrupting the Canadian healthcare system in every way possible to help his father fight his terminal illness to the bitter end, while reuniting some of Remy's old friends, including Pierre, Alain, Dominique, Diane, and Claude, who return to see their friend before he passes on.",
-    "poster_url": "posters/11042.jpg",
-    "tmdb_id": 11042,
-    "tmdb_rating": 7.0,
-    "imdb_id": "tt0338135",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.67,
-    "letterboxd_url": "https://letterboxd.com/film/the-barbarian-invasions/",
-    "screen_australia_url": "",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "runtime_mins": 99,
-    "revenue": 34883010,
-    "budget": 8000000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:29:37.052083"
-  },
-  {
     "title": "the beautiful country",
     "year": 2004,
     "festivals": [
@@ -157662,6 +157728,34 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-10-05T08:26:12.712579"
+  },
+  {
+    "title": "the scent of blood",
+    "year": 2004,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Mario Martone",
+    "synopsis": "A couple of bourgeois intellectuals, Carlo and Silvia, have been married for twenty years. While she lives in their flat in Rome, he spends most of his time in the country house where he writes his books, openly living with his younger lover, Lù. In return, Carlo has long accepted that her wife may have lovers, but her volatile relationship with a young neo-fascist suddenly rekindles his jealousy.",
+    "poster_url": "posters/62027.jpg",
+    "tmdb_id": 62027,
+    "tmdb_rating": 5.6,
+    "imdb_id": "tt0374916",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": "https://letterboxd.com/film/the-scent-of-blood/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 100,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:19.293966"
   },
   {
     "title": "the sea inside",
@@ -158577,6 +158671,34 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:21:13.160088"
+  },
+  {
+    "title": "woman of breakwater",
+    "year": 2004,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Mario O'Hara",
+    "synopsis": "Two brothers migrate to a city to escape the violence in their village, but the city's leader has other plans in mind for them.",
+    "poster_url": "posters/215698.jpg",
+    "tmdb_id": 215698,
+    "tmdb_rating": 9.0,
+    "imdb_id": "tt0412473",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": "https://letterboxd.com/film/woman-of-breakwater/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 127,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:21.596136"
   },
   {
     "title": "working slowly (radio alice)",
@@ -161124,10 +161246,10 @@
     "added_at": "2026-04-20T12:05:18.904408"
   },
   {
-    "title": "james journey to jerusalem",
+    "title": "james' journey to jerusalem",
     "year": 2003,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Ra'anan Alexandrowicz",
     "synopsis": "During his journey to Jerusalem young James learns the meaning of being Israeli.",
@@ -161150,7 +161272,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:57:40.324308"
+    "added_at": "2026-12-14T16:54:55.331361"
   },
   {
     "title": "jesus, you know",
@@ -161265,63 +161387,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:49:10.272976"
-  },
-  {
-    "title": "la grande séduction",
-    "year": 2003,
-    "festivals": [
-      "Directors Fortnight"
-    ],
-    "director": "Jean-François Pouliot",
-    "synopsis": "A much-needed boost, in the form of a new factory, is promised to the residents of the tiny fishing village St. Marie-La-Mauderne, provided they can lure a doctor to take up full-time residency on the island. Inspired, the villagers devise a scheme to make Dr. Christopher Lewis a local.",
-    "poster_url": "posters/41277.jpg",
-    "tmdb_id": 41277,
-    "tmdb_rating": 6.9,
-    "imdb_id": "tt0366532",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ],
-    "runtime_mins": 108,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-30T10:57:42.410183"
-  },
-  {
-    "title": "las horas del dia",
-    "year": 2003,
-    "festivals": [
-      "Directors Fortnight"
-    ],
-    "director": "Jaime Rosales",
-    "synopsis": "Abel lives with his mother in a small town on the outskirts of Barcelona. His life, grey and boring, is based on the small family business, his mother's house, his girlfriend's bed, and the town bars. However under an appearance of quiet and gentle man, Abel hides a dark and morbid personality.",
-    "poster_url": "posters/102514.jpg",
-    "tmdb_id": 102514,
-    "tmdb_rating": 5.5,
-    "imdb_id": "tt0367863",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 103,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-30T10:57:44.399325"
   },
   {
     "title": "last life in the universe",
@@ -162156,10 +162221,10 @@
     "added_at": "2026-08-10T04:22:00.101919"
   },
   {
-    "title": "niki et flo",
+    "title": "niki and flo",
     "year": 2003,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Lucian Pintilie",
     "synopsis": "In this very black comedy about ill-suited neighbors united by marriage, Niki is a former colonel in the Romanian army whose daughter is married to the son of Flo, an aging Bohemian who is full of schemes for the “new” Romania. As the young couple prepares to emigrate to the U.S., Niki is obliged to interact with Flo, whom he finds totally unbearable.",
@@ -162168,8 +162233,8 @@
     "tmdb_rating": 5.7,
     "imdb_id": "tt0368078",
     "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
+    "letterboxd_rating": 3.54,
+    "letterboxd_url": "https://letterboxd.com/film/niki-and-flo/",
     "screen_australia_url": "",
     "genres": [
       "Drama"
@@ -162181,7 +162246,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:57:46.588657"
+    "added_at": "2026-12-14T16:54:57.674725"
   },
   {
     "title": "no hay tierra sin dueño",
@@ -162239,6 +162304,36 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:49:29.212363"
+  },
+  {
+    "title": "no rest for the brave",
+    "year": 2003,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Alain Guiraudie",
+    "synopsis": "A strange man is involved in a village massacre and drug dealing.",
+    "poster_url": "posters/104505.jpg",
+    "tmdb_id": 104505,
+    "tmdb_rating": 5.6,
+    "imdb_id": "tt0339553",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.55,
+    "letterboxd_url": "https://letterboxd.com/film/no-rest-for-the-brave/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ],
+    "runtime_mins": 107,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:00.201222"
   },
   {
     "title": "noi the albino",
@@ -162414,36 +162509,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:49:31.295054"
-  },
-  {
-    "title": "pas de repos pour les braves",
-    "year": 2003,
-    "festivals": [
-      "Directors Fortnight"
-    ],
-    "director": "Alain Guiraudie",
-    "synopsis": "A strange man is involved in a village massacre and drug dealing.",
-    "poster_url": "posters/104505.jpg",
-    "tmdb_id": 104505,
-    "tmdb_rating": 5.6,
-    "imdb_id": "tt0339553",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.55,
-    "letterboxd_url": "https://letterboxd.com/film/pas-de-repos-pour-les-braves/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "Comedy",
-      "Romance"
-    ],
-    "runtime_mins": 107,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-30T10:57:48.648042"
   },
   {
     "title": "people i know",
@@ -162675,7 +162740,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:18:28.601861"
+    "added_at": "2026-12-14T16:54:47.925199"
   },
   {
     "title": "sa-yeon",
@@ -162883,6 +162948,35 @@
     "added_at": "2026-10-05T08:25:18.722189"
   },
   {
+    "title": "seducing doctor lewis",
+    "year": 2003,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Jean-François Pouliot",
+    "synopsis": "A much-needed boost, in the form of a new factory, is promised to the residents of the tiny fishing village St. Marie-La-Mauderne, provided they can lure a doctor to take up full-time residency on the island. Inspired, the villagers devise a scheme to make Dr. Christopher Lewis a local.",
+    "poster_url": "posters/41277.jpg",
+    "tmdb_id": 41277,
+    "tmdb_rating": 6.9,
+    "imdb_id": "tt0366532",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.52,
+    "letterboxd_url": "https://letterboxd.com/film/seducing-doctor-lewis/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "runtime_mins": 108,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:55:02.715951"
+  },
+  {
     "title": "silence between two thoughts",
     "year": 2003,
     "festivals": [
@@ -163079,6 +163173,35 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-10-05T08:25:04.142403"
+  },
+  {
+    "title": "the barbarian invasions",
+    "year": 2003,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Denys Arcand",
+    "synopsis": "In this belated sequel to 'The Decline of the American Empire', middle-aged Montreal college professor, Remy, learns that he is dying of liver cancer. His ex-wife, Louise, asks their estranged son, Sebastian, a successful businessman living in London, to come home. Sebastian makes the impossible happen, using his contacts and disrupting the Canadian healthcare system in every way possible to help his father fight his terminal illness to the bitter end, while reuniting some of Remy's old friends, including Pierre, Alain, Dominique, Diane, and Claude, who return to see their friend before he passes on.",
+    "poster_url": "posters/11042.jpg",
+    "tmdb_id": 11042,
+    "tmdb_rating": 7.0,
+    "imdb_id": "tt0338135",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.67,
+    "letterboxd_url": "https://letterboxd.com/film/the-barbarian-invasions/",
+    "screen_australia_url": "",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "runtime_mins": 99,
+    "revenue": 34883010,
+    "budget": 8000000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:54:38.367496"
   },
   {
     "title": "the best of youth",
@@ -163337,6 +163460,34 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-10-19T07:28:51.049350"
+  },
+  {
+    "title": "the hours of the day",
+    "year": 2003,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Jaime Rosales",
+    "synopsis": "Abel lives with his mother in a small town on the outskirts of Barcelona. His life, grey and boring, is based on the small family business, his mother's house, his girlfriend's bed, and the town bars. However under an appearance of quiet and gentle man, Abel hides a dark and morbid personality.",
+    "poster_url": "posters/102514.jpg",
+    "tmdb_id": 102514,
+    "tmdb_rating": 5.5,
+    "imdb_id": "tt0367863",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.43,
+    "letterboxd_url": "https://letterboxd.com/film/the-hours-of-the-day/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 103,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:54:52.916960"
   },
   {
     "title": "the human stain",
@@ -163776,7 +163927,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-02T08:56:22.389496"
+    "added_at": "2026-12-14T16:54:41.041506"
   },
   {
     "title": "the twilight samurai",
@@ -163974,7 +164125,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-09T09:18:30.765316"
+    "added_at": "2026-12-14T16:54:50.399136"
   },
   {
     "title": "tiresia",
@@ -164090,7 +164241,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-23T10:20:24.280487"
+    "added_at": "2026-12-14T16:54:43.181933"
   },
   {
     "title": "uzak",
@@ -164297,34 +164448,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-08-10T04:22:30.939728"
-  },
-  {
-    "title": "yasujirō ozu",
-    "year": 2003,
-    "festivals": [
-      "Berlin"
-    ],
-    "director": "Abbas Kiarostami",
-    "synopsis": "Finding himself in a house in the north of Iran by the Caspian Sea, the director picked up his handheld DV camera and began filming the seemingly anodyne events happening on the 500 metres of beach in front of his house—a piece of wood toyed with by the waves, people walking by the sea, indistinct shapes on a wintry beach or noisy ducks.",
-    "poster_url": "posters/126004.jpg",
-    "tmdb_id": 126004,
-    "tmdb_rating": 5.9,
-    "imdb_id": "tt0409965",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Documentary"
-    ],
-    "runtime_mins": 74,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-10-19T07:29:04.089601"
   },
   {
     "title": "yes nurse! no nurse!",
@@ -165145,10 +165268,10 @@
     "added_at": "2026-11-16T09:18:38.652101"
   },
   {
-    "title": "apartment #5c",
+    "title": "apartment 5c",
     "year": 2002,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Raphaël Nadjari",
     "synopsis": "Nicky and Uri, two young Israeli, arrive in New York, living off small theft. They set down in a very modest Brooklyn appartment. One night, during an argument with Uri, Nicky inadvertently shoots herself in the leg.",
@@ -165170,7 +165293,7 @@
     "distributor_intl": "",
     "sales_agent": "mk2 Films",
     "producers": [],
-    "added_at": "2026-11-30T10:57:36.266630"
+    "added_at": "2026-12-14T16:54:26.079214"
   },
   {
     "title": "balseros (rafters)",
@@ -165731,10 +165854,10 @@
     "added_at": "2026-11-23T10:23:29.274417"
   },
   {
-    "title": "chihwaseon",
+    "title": "chi-hwa-seon",
     "year": 2002,
     "festivals": [
-      "Toronto"
+      "Cannes"
     ],
     "director": "Im Kwon-taek",
     "synopsis": "Jang Seung-eop, also known as \"Chihwaseon,\" drinks and paints all day. Through Mae-hyang, he learns the meaning of fate, sees art beyond even the smallest things, and sets out for the path he seeks.",
@@ -165743,8 +165866,8 @@
     "tmdb_rating": 7.0,
     "imdb_id": "tt0317234",
     "imdb_rating": null,
-    "letterboxd_rating": 3.62,
-    "letterboxd_url": "https://letterboxd.com/film/chihwaseon/",
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
     "screen_australia_url": "",
     "genres": [
       "Drama",
@@ -165757,7 +165880,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-23T10:22:37.728496"
+    "added_at": "2026-12-14T16:54:16.400957"
   },
   {
     "title": "culture (film)",
@@ -166076,34 +166199,6 @@
     "added_at": "2026-11-23T10:22:39.839629"
   },
   {
-    "title": "filles perdues, cheveux gras",
-    "year": 2002,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Claude Duty",
-    "synopsis": "Claude Duty's feature-length debut Filles Perdues, Cheveux Gras (Hypnotized and Hysterical, (Hairstylist Wanted)) is an offbeat comedy about three women. Elodi (Olivia Bonamy) is a struggling single mother. Natacha (Marina Fois) is an upbeat alcoholic hair stylist whose beloved pet cat has disappeared. Marianne (Amira Casar) is drawn to a roguish, sexually adventurous art dealer. Their lives intertwine in a variety of ways. Song and dance numbers, as well as animated sequences, punctuate the film.",
-    "poster_url": "posters/59508.jpg",
-    "tmdb_id": 59508,
-    "tmdb_rating": 5.3,
-    "imdb_id": "tt0293155",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.21,
-    "letterboxd_url": "https://letterboxd.com/film/filles-perdues-cheveux-gras/",
-    "screen_australia_url": "",
-    "genres": [
-      "Comedy"
-    ],
-    "runtime_mins": 100,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:20:11.262972"
-  },
-  {
     "title": "fix: the story of an addicted city",
     "year": 2002,
     "festivals": [
@@ -166394,6 +166489,34 @@
     "added_at": "2026-11-23T10:23:46.590739"
   },
   {
+    "title": "hypnotized and hysterical (hairstylist wanted)",
+    "year": 2002,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Claude Duty",
+    "synopsis": "Claude Duty's feature-length debut Filles Perdues, Cheveux Gras (Hypnotized and Hysterical, (Hairstylist Wanted)) is an offbeat comedy about three women. Elodi (Olivia Bonamy) is a struggling single mother. Natacha (Marina Fois) is an upbeat alcoholic hair stylist whose beloved pet cat has disappeared. Marianne (Amira Casar) is drawn to a roguish, sexually adventurous art dealer. Their lives intertwine in a variety of ways. Song and dance numbers, as well as animated sequences, punctuate the film.",
+    "poster_url": "posters/59508.jpg",
+    "tmdb_id": 59508,
+    "tmdb_rating": 5.3,
+    "imdb_id": "tt0293155",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.21,
+    "letterboxd_url": "https://letterboxd.com/film/hypnotized-and-hysterical-hairstylist-wanted/",
+    "screen_australia_url": "",
+    "genres": [
+      "Comedy"
+    ],
+    "runtime_mins": 100,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:54:31.149618"
+  },
+  {
     "title": "if....",
     "year": 2002,
     "festivals": [
@@ -166460,8 +166583,7 @@
     "title": "irréversible",
     "year": 2002,
     "festivals": [
-      "Cannes",
-      "Toronto"
+      "Cannes"
     ],
     "director": "Gaspar Noé",
     "synopsis": "A woman’s lover and her ex-boyfriend take justice into their own hands after she becomes the victim of a rapist. Because some acts can’t be undone. Because man is an animal. Because the desire for vengeance is a natural impulse. Because most crimes remain unpunished.",
@@ -166485,7 +166607,7 @@
     "distributor_intl": "",
     "sales_agent": "Wild Bunch",
     "producers": [],
-    "added_at": "2026-11-02T08:56:09.289015"
+    "added_at": "2026-12-14T16:54:18.663096"
   },
   {
     "title": "is the crown at war with us?",
@@ -166691,35 +166813,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-23T10:25:36.293922"
-  },
-  {
-    "title": "kim ki-duk",
-    "year": 2002,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "Kim Ki-duk",
-    "synopsis": "Mute Hee-Jin is working as a clerk in a fishing resort in the Korean wilderness; selling baits, food and occasionally her body to the fishing tourists. One day she falls in love with Hyun-Shik, who is on the run from the police, and rescues him with a fish hook when he tries to commit suicide.",
-    "poster_url": "posters/8653.jpg",
-    "tmdb_id": 8653,
-    "tmdb_rating": 6.9,
-    "imdb_id": "tt0255589",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "Thriller"
-    ],
-    "runtime_mins": 90,
-    "revenue": 24963,
-    "budget": 50000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:25:40.547903"
   },
   {
     "title": "kwak kyung-taek",
@@ -167300,10 +167393,10 @@
     "added_at": "2026-11-23T10:25:05.786828"
   },
   {
-    "title": "marie-jo et ses 2 amours",
+    "title": "marie-jo and her two lovers",
     "year": 2002,
     "festivals": [
-      "Toronto"
+      "Cannes"
     ],
     "director": "Robert Guédiguian",
     "synopsis": "Marie-Jo is a middleaged woman living an ordinary life in Marseilles with her husband, Daniel and her daughter, Julie. Daniel runs a small construction business in which Marie-Jo helps. She also works at the local hospital. Outwardly their marriage is loving. But Marie-Jo has been in love with another man for more than twelve months.Marco works as a harbour pilot and is deeply in love with Marie-Jo. Learning that loving two men is impossible, Marie-Jo is forced to make a choice.",
@@ -167326,7 +167419,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-23T10:26:02.101062"
+    "added_at": "2026-12-14T16:54:20.994898"
   },
   {
     "title": "marius et jeannette",
@@ -167846,10 +167939,10 @@
     "added_at": "2026-11-23T10:23:57.437106"
   },
   {
-    "title": "nada +",
+    "title": "nada+",
     "year": 2002,
     "festivals": [
-      "Directors Fortnight"
+      "Cannes"
     ],
     "director": "Mike Leigh",
     "synopsis": "Penny works at a supermarket and Phil is a gentle taxi-driver. Penny’s love for Phil has run dry and they lead joyless lives with their two children, Rachel, a cleaner, and Rory, who is unemployed and aggressive.",
@@ -167871,7 +167964,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-11-30T10:57:38.298303"
+    "added_at": "2026-12-14T16:54:28.692735"
   },
   {
     "title": "naqoyqatsi",
@@ -168918,6 +169011,36 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-23T10:24:10.404976"
+  },
+  {
+    "title": "star wars: episode ii – attack of the clones",
+    "year": 2002,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "George Lucas",
+    "synopsis": "Following an assassination attempt on Senator Padmé Amidala, Jedi Knights Anakin Skywalker and Obi-Wan Kenobi investigate a mysterious plot into the heart of the Separatist movement and the beginning of the Clone Wars.",
+    "poster_url": "posters/1894.jpg",
+    "tmdb_id": 1894,
+    "tmdb_rating": 6.6,
+    "imdb_id": "tt0121765",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.19,
+    "letterboxd_url": "https://letterboxd.com/film/star-wars-episode-ii-attack-of-the-clones/",
+    "screen_australia_url": "",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "runtime_mins": 142,
+    "revenue": 649398328,
+    "budget": 120000000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:54:23.390450"
   },
   {
     "title": "sur le bout des doigts",
@@ -170161,36 +170284,6 @@
     "added_at": "2026-11-16T09:19:13.723041"
   },
   {
-    "title": "à l'attaque!",
-    "year": 2002,
-    "festivals": [
-      "Toronto"
-    ],
-    "director": "George Lucas",
-    "synopsis": "Following an assassination attempt on Senator Padmé Amidala, Jedi Knights Anakin Skywalker and Obi-Wan Kenobi investigate a mysterious plot into the heart of the Separatist movement and the beginning of the Clone Wars.",
-    "poster_url": "posters/1894.jpg",
-    "tmdb_id": 1894,
-    "tmdb_rating": 6.6,
-    "imdb_id": "tt0121765",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/lattaque/",
-    "screen_australia_url": "",
-    "genres": [
-      "Adventure",
-      "Action",
-      "Science Fiction"
-    ],
-    "runtime_mins": 142,
-    "revenue": 649398328,
-    "budget": 120000000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-11-23T10:26:08.745133"
-  },
-  {
     "title": "à la place du coeur",
     "year": 2002,
     "festivals": [
@@ -170999,36 +171092,6 @@
     "added_at": "2026-11-16T09:17:23.440498"
   },
   {
-    "title": "cannes film festival",
-    "year": 2001,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Harvey Frost",
-    "synopsis": "A comedic murder mystery set in the middle of the Cannes Film Fest. Amidst the bumbling and drama, twists and turns emerge.",
-    "poster_url": "posters/1017815.jpg",
-    "tmdb_id": 1017815,
-    "tmdb_rating": 8.0,
-    "imdb_id": "tt0245301",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Comedy",
-      "Mystery",
-      "TV Movie"
-    ],
-    "runtime_mins": 100,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:40.088903"
-  },
-  {
     "title": "carrément à l'ouest",
     "year": 2001,
     "festivals": [
@@ -171257,34 +171320,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-08-10T04:20:56.658382"
-  },
-  {
-    "title": "danièle huillet",
-    "year": 2001,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Pedro Costa, Thierry Lounas",
-    "synopsis": "The original television version of 'Where Does Your Hidden Smile Lie?'",
-    "poster_url": "",
-    "tmdb_id": 403061,
-    "tmdb_rating": 6.0,
-    "imdb_id": "",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Documentary"
-    ],
-    "runtime_mins": 72,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:50.566025"
   },
   {
     "title": "dark blue world",
@@ -172242,6 +172277,34 @@
     "added_at": "2026-08-10T04:20:43.959906"
   },
   {
+    "title": "jean-marie straub",
+    "year": 2001,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Pedro Costa, Thierry Lounas",
+    "synopsis": "The original television version of 'Where Does Your Hidden Smile Lie?'",
+    "poster_url": "",
+    "tmdb_id": 403061,
+    "tmdb_rating": 6.0,
+    "imdb_id": "",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Documentary"
+    ],
+    "runtime_mins": 72,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:54:13.050243"
+  },
+  {
     "title": "jeunesse dorée",
     "year": 2001,
     "festivals": [
@@ -172761,6 +172824,34 @@
     "added_at": "2026-08-10T04:18:49.139711"
   },
   {
+    "title": "l’orphelin d’anyang",
+    "year": 2001,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Wang Chao",
+    "synopsis": "An unemployed factory worker adopts the child of a desperate prostitute in exchange for 200 yuan a month in child support. When the woman's pimp, a local gangster, not only finds out that he may have fathered the child, but also that he is dying of cancer, he decides that he must adopt the baby - and is willing to resort to violence if necessary.",
+    "poster_url": "posters/125829.jpg",
+    "tmdb_id": 125829,
+    "tmdb_rating": 6.5,
+    "imdb_id": "tt0285848",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Drama"
+    ],
+    "runtime_mins": 84,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:35.168311"
+  },
+  {
     "title": "made in the usa",
     "year": 2001,
     "festivals": [
@@ -172843,6 +172934,35 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:17:49.380226"
+  },
+  {
+    "title": "marfa si banii",
+    "year": 2001,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Cristi Puiu",
+    "synopsis": "A young man from Constanța who has his own business aims to expand, but he doesn't have the resources.",
+    "poster_url": "posters/56256.jpg",
+    "tmdb_id": 56256,
+    "tmdb_rating": 6.6,
+    "imdb_id": "tt0289320",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "runtime_mins": 90,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:37.461315"
   },
   {
     "title": "margarita happy hour",
@@ -173532,6 +173652,35 @@
     "added_at": "2026-11-09T09:32:28.747555"
   },
   {
+    "title": "rain",
+    "year": 2001,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Robert J. Wilson",
+    "synopsis": "A German Shepherd Dog named Rain is trained to fight in the Vietnam War and his intelligence and courage in the face of adversity wins the respect and loyalty of his platoon.",
+    "poster_url": "posters/235107.jpg",
+    "tmdb_id": 235107,
+    "tmdb_rating": 5.2,
+    "imdb_id": "tt0265611",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": "https://letterboxd.com/film/rain-2001/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "runtime_mins": 96,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:40.137280"
+  },
+  {
     "title": "rasganço",
     "year": 2001,
     "festivals": [
@@ -173823,35 +173972,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-04-20T11:40:23.077837"
-  },
-  {
-    "title": "stuff and dough",
-    "year": 2001,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Cristi Puiu",
-    "synopsis": "A young man from Constanța who has his own business aims to expand, but he doesn't have the resources.",
-    "poster_url": "posters/56256.jpg",
-    "tmdb_id": 56256,
-    "tmdb_rating": 6.6,
-    "imdb_id": "tt0289320",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.58,
-    "letterboxd_url": "https://letterboxd.com/film/stuff-and-dough/",
-    "screen_australia_url": "",
-    "genres": [
-      "Crime",
-      "Drama"
-    ],
-    "runtime_mins": 90,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:48.485536"
   },
   {
     "title": "sur mes lèvres",
@@ -174674,34 +174794,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-08-10T04:18:57.864078"
-  },
-  {
-    "title": "the orphan of anyang",
-    "year": 2001,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Wang Chao",
-    "synopsis": "An unemployed factory worker adopts the child of a desperate prostitute in exchange for 200 yuan a month in child support. When the woman's pimp, a local gangster, not only finds out that he may have fathered the child, but also that he is dying of cancer, he decides that he must adopt the baby - and is willing to resort to violence if necessary.",
-    "poster_url": "posters/125829.jpg",
-    "tmdb_id": 125829,
-    "tmdb_rating": 6.5,
-    "imdb_id": "tt0285848",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/the-orphan-of-anyang/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama"
-    ],
-    "runtime_mins": 84,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:46.387295"
   },
   {
     "title": "the safety of objects",
@@ -176036,35 +176128,6 @@
     "added_at": "2026-08-24T03:27:45.032417"
   },
   {
-    "title": "a time for drunken horses",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Bahman Ghobadi",
-    "synopsis": "After their father dies, a family of five children are forced to survive on their own in a Kurdish village on the border of Iran and Iraq.",
-    "poster_url": "posters/29270.jpg",
-    "tmdb_id": 29270,
-    "tmdb_rating": 7.6,
-    "imdb_id": "tt0259072",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.93,
-    "letterboxd_url": "https://letterboxd.com/film/a-time-for-drunken-horses/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "War"
-    ],
-    "runtime_mins": 80,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:34.009336"
-  },
-  {
     "title": "adanggaman",
     "year": 2000,
     "festivals": [
@@ -176440,35 +176503,6 @@
     "added_at": "2026-08-24T03:28:26.929250"
   },
   {
-    "title": "bread and tulips",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Silvio Soldini",
-    "synopsis": "An endearing light comedy about a woman who spontaneously becomes a resident of Venice after her family left her behind. While enjoying the wonderful people she meets she achieves a new life and the first time independent of her family.",
-    "poster_url": "posters/552.jpg",
-    "tmdb_id": 552,
-    "tmdb_rating": 7.1,
-    "imdb_id": "tt0237539",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.67,
-    "letterboxd_url": "https://letterboxd.com/film/bread-and-tulips/",
-    "screen_australia_url": "",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "runtime_mins": 114,
-    "revenue": 9735211,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:25.631871"
-  },
-  {
     "title": "breathe in/breathe out",
     "year": 2000,
     "festivals": [
@@ -176606,35 +176640,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-12-07T11:00:36.120589"
-  },
-  {
-    "title": "c'est pas si compliqué",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Nancy Meyers",
-    "synopsis": "Ten years after their divorce, Jane and Jake Adler unite for their son's college graduation and unexpectedly end up sleeping together. But Jake is married, and Jane is embarking on a new romance with her architect. Now, she has to sort out her life—just when she thought she had it all figured out.",
-    "poster_url": "posters/22897.jpg",
-    "tmdb_id": 22897,
-    "tmdb_rating": 6.5,
-    "imdb_id": "tt1230414",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "runtime_mins": 121,
-    "revenue": 219103655,
-    "budget": 85000000,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:38.109960"
   },
   {
     "title": "calle 54",
@@ -176869,10 +176874,39 @@
     "added_at": "2026-11-16T09:46:58.914882"
   },
   {
-    "title": "dancer in the dark",
+    "title": "c’est pas si compliqué",
     "year": 2000,
     "festivals": [
-      "Cannes"
+      "Directors Fortnight"
+    ],
+    "director": "Nancy Meyers",
+    "synopsis": "Ten years after their divorce, Jane and Jake Adler unite for their son's college graduation and unexpectedly end up sleeping together. But Jake is married, and Jane is embarking on a new romance with her architect. Now, she has to sort out her life—just when she thought she had it all figured out.",
+    "poster_url": "posters/22897.jpg",
+    "tmdb_id": 22897,
+    "tmdb_rating": 6.5,
+    "imdb_id": "tt1230414",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "runtime_mins": 121,
+    "revenue": 219103655,
+    "budget": 85000000,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:32.819053"
+  },
+  {
+    "title": "dancer",
+    "year": 2000,
+    "festivals": [
+      "Directors Fortnight"
     ],
     "director": "Lars von Trier",
     "synopsis": "Selma, a Czech immigrant on the verge of blindness, struggles to make ends meet for herself and her young son, who has inherited the same genetic disorder and will suffer the same fate without an expensive operation. When life becomes increasingly difficult, Selma learns to cope through her love of musicals, dreaming up little numbers to the rhythmic beats of her surroundings.",
@@ -176881,8 +176915,8 @@
     "tmdb_rating": 7.8,
     "imdb_id": "tt0168629",
     "imdb_rating": null,
-    "letterboxd_rating": 4.23,
-    "letterboxd_url": "https://letterboxd.com/film/dancer-in-the-dark/",
+    "letterboxd_rating": null,
+    "letterboxd_url": "https://letterboxd.com/film/dancer/",
     "screen_australia_url": "",
     "genres": [
       "Drama",
@@ -176895,7 +176929,7 @@
     "distributor_intl": "",
     "sales_agent": "",
     "producers": [],
-    "added_at": "2026-12-07T11:00:06.691816"
+    "added_at": "2026-12-14T17:02:20.865326"
   },
   {
     "title": "dancing at the blue iguana",
@@ -178000,65 +178034,6 @@
     "added_at": "2026-11-16T09:47:05.433954"
   },
   {
-    "title": "krampack",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Cesc Gay",
-    "synopsis": "While his parents are away for the summer, 16-year-old Dani invites his best friend, the irrepressible Nico, to stay for the holidays. Jealously rears its head when Nico appears more interested in the local girls than in Dani. Hot summer nights and too many  joints lead to experimentation which neither boy can talk about, a situation complicated by the appearance of the older and openly gay Julián, a published writer and old friend of Dani’s father.",
-    "poster_url": "posters/12806.jpg",
-    "tmdb_id": 12806,
-    "tmdb_rating": 5.9,
-    "imdb_id": "tt0250478",
-    "imdb_rating": null,
-    "letterboxd_rating": 3.15,
-    "letterboxd_url": "https://letterboxd.com/film/krampack/",
-    "screen_australia_url": "",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "runtime_mins": 91,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:21.352462"
-  },
-  {
-    "title": "l'affaire marcorelle",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Serge Le Péron",
-    "synopsis": "François Marcorelle, an investigation magistrate in Chambéry, finds himself in the room of a young Polish girl that he met in a restaurant",
-    "poster_url": "posters/387667.jpg",
-    "tmdb_id": 387667,
-    "tmdb_rating": 4.9,
-    "imdb_id": "tt0247153",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/laffaire-marcorelle/",
-    "screen_australia_url": "",
-    "genres": [
-      "Drama",
-      "Fantasy",
-      "Thriller"
-    ],
-    "runtime_mins": 92,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:23.509345"
-  },
-  {
     "title": "la captive",
     "year": 2000,
     "festivals": [
@@ -178290,34 +178265,6 @@
     "added_at": "2026-11-16T09:47:10.185995"
   },
   {
-    "title": "lee chang-dong",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Alain Mazars",
-    "synopsis": "A portrait of the South Korean screenwriter, director and producer Lee Chang-Dong through his work, this documentary provides a thematic analysis of his films, most of which have been selected for and received awards at the Cannes Film Festival.",
-    "poster_url": "posters/953536.jpg",
-    "tmdb_id": 953536,
-    "tmdb_rating": 7.5,
-    "imdb_id": "tt22457818",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Documentary"
-    ],
-    "runtime_mins": 100,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:29.914950"
-  },
-  {
     "title": "les autres filles",
     "year": 2000,
     "festivals": [
@@ -178344,6 +178291,32 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:16:53.330218"
+  },
+  {
+    "title": "les fantômes des trois madeleine",
+    "year": 2000,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Guylaine Dionne",
+    "synopsis": "Three women who share a familial bond but little more come to know each other better in this beautifully-photographed drama. Marie-Madeleine (Sylvie Drapeau) is a photographer in her mid-30s who, for the first time, has come into contact with Mado (France Arbour), her biological mother, who put her up for adoption shortly after she was born. Marie-Madeleine is to take a long road trip for a magazine assignment, and she invites Mado along. Joining the two women is Marie-Madeleine's daughter (Isadora Galwey), who has yet to meet her German father. The three women share their thoughts and ideas as they travel through an idyllic setting to photograph birds. Les Fantomes des Trois Madeleine was shown at the 2000 Cannes Film Festival as part of the Directors Fortnight series.",
+    "poster_url": "posters/387670.jpg",
+    "tmdb_id": 387670,
+    "tmdb_rating": 6.3,
+    "imdb_id": "tt0188613",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [],
+    "runtime_mins": 82,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:23.336192"
   },
   {
     "title": "les filles ne savent pas nager",
@@ -178518,6 +178491,36 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:47:14.565206"
+  },
+  {
+    "title": "l’affaire marcorelle",
+    "year": 2000,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Serge Le Péron",
+    "synopsis": "François Marcorelle, an investigation magistrate in Chambéry, finds himself in the room of a young Polish girl that he met in a restaurant",
+    "poster_url": "posters/387667.jpg",
+    "tmdb_id": 387667,
+    "tmdb_rating": 4.9,
+    "imdb_id": "tt0247153",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": "https://letterboxd.com/film/laffaire-marcorelle/",
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Thriller"
+    ],
+    "runtime_mins": 92,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:25.797835"
   },
   {
     "title": "mallboy",
@@ -178722,6 +178725,35 @@
     "added_at": "2026-11-16T09:16:22.663657"
   },
   {
+    "title": "nico and dani",
+    "year": 2000,
+    "festivals": [
+      "Cannes"
+    ],
+    "director": "Cesc Gay",
+    "synopsis": "While his parents are away for the summer, 16-year-old Dani invites his best friend, the irrepressible Nico, to stay for the holidays. Jealously rears its head when Nico appears more interested in the local girls than in Dani. Hot summer nights and too many  joints lead to experimentation which neither boy can talk about, a situation complicated by the appearance of the older and openly gay Julián, a published writer and old friend of Dani’s father.",
+    "poster_url": "posters/12806.jpg",
+    "tmdb_id": 12806,
+    "tmdb_rating": 5.9,
+    "imdb_id": "tt0250478",
+    "imdb_rating": null,
+    "letterboxd_rating": 3.15,
+    "letterboxd_url": "https://letterboxd.com/film/nico-and-dani/",
+    "screen_australia_url": "",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "runtime_mins": 91,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T16:54:10.378485"
+  },
+  {
     "title": "nueces para el amor",
     "year": 2000,
     "festivals": [
@@ -178836,6 +178868,35 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-10-05T08:22:10.076202"
+  },
+  {
+    "title": "pane e tulipani",
+    "year": 2000,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Silvio Soldini",
+    "synopsis": "An endearing light comedy about a woman who spontaneously becomes a resident of Venice after her family left her behind. While enjoying the wonderful people she meets she achieves a new life and the first time independent of her family.",
+    "poster_url": "posters/552.jpg",
+    "tmdb_id": 552,
+    "tmdb_rating": 7.1,
+    "imdb_id": "tt0237539",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "runtime_mins": 114,
+    "revenue": 9735211,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:28.163708"
   },
   {
     "title": "paragraph 175",
@@ -180457,32 +180518,6 @@
     "added_at": "2026-12-07T11:00:17.299486"
   },
   {
-    "title": "the three madeleines",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Guylaine Dionne",
-    "synopsis": "Three women who share a familial bond but little more come to know each other better in this beautifully-photographed drama. Marie-Madeleine (Sylvie Drapeau) is a photographer in her mid-30s who, for the first time, has come into contact with Mado (France Arbour), her biological mother, who put her up for adoption shortly after she was born. Marie-Madeleine is to take a long road trip for a magazine assignment, and she invites Mado along. Joining the two women is Marie-Madeleine's daughter (Isadora Galwey), who has yet to meet her German father. The three women share their thoughts and ideas as they travel through an idyllic setting to photograph birds. Les Fantomes des Trois Madeleine was shown at the 2000 Cannes Film Festival as part of the Directors Fortnight series.",
-    "poster_url": "posters/387670.jpg",
-    "tmdb_id": 387670,
-    "tmdb_rating": 6.3,
-    "imdb_id": "tt0188613",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": "https://letterboxd.com/film/the-three-madeleines/",
-    "screen_australia_url": "",
-    "genres": [],
-    "runtime_mins": 82,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:31.911935"
-  },
-  {
     "title": "the truth about tully",
     "year": 2000,
     "festivals": [
@@ -180742,36 +180777,6 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-11-16T09:17:16.859017"
-  },
-  {
-    "title": "tran anh hung",
-    "year": 2000,
-    "festivals": [
-      "Cannes"
-    ],
-    "director": "Matt Peters",
-    "synopsis": "After discovering he has powers, 11-year-old Jonathan Kent and assassin-turned-Boy-Wonder Damian Wayne must join forces to rescue their fathers (Superman & Batman) and save the planet from the malevolent alien force known as Starro.",
-    "poster_url": "posters/886396.jpg",
-    "tmdb_id": 886396,
-    "tmdb_rating": 7.7,
-    "imdb_id": "tt21197740",
-    "imdb_rating": null,
-    "letterboxd_rating": null,
-    "letterboxd_url": null,
-    "screen_australia_url": "",
-    "genres": [
-      "Animation",
-      "Action",
-      "Science Fiction"
-    ],
-    "runtime_mins": 80,
-    "revenue": null,
-    "budget": null,
-    "distributor": "",
-    "distributor_intl": "",
-    "sales_agent": "",
-    "producers": [],
-    "added_at": "2026-12-07T11:00:19.356985"
   },
   {
     "title": "two family house",
@@ -181232,5 +181237,34 @@
     "sales_agent": "",
     "producers": [],
     "added_at": "2026-10-05T08:22:45.958082"
+  },
+  {
+    "title": "zamani barayé masti asbha – un temps pour l’ivresse des chevaux",
+    "year": 2000,
+    "festivals": [
+      "Directors Fortnight"
+    ],
+    "director": "Bahman Ghobadi",
+    "synopsis": "After their father dies, a family of five children are forced to survive on their own in a Kurdish village on the border of Iran and Iraq.",
+    "poster_url": "posters/29270.jpg",
+    "tmdb_id": 29270,
+    "tmdb_rating": 7.6,
+    "imdb_id": "tt0259072",
+    "imdb_rating": null,
+    "letterboxd_rating": null,
+    "letterboxd_url": null,
+    "screen_australia_url": "",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "runtime_mins": 80,
+    "revenue": null,
+    "budget": null,
+    "distributor": "",
+    "distributor_intl": "",
+    "sales_agent": "",
+    "producers": [],
+    "added_at": "2026-12-14T17:02:30.407448"
   }
 ]
